@@ -1,0 +1,182 @@
+﻿{
+    "by_month":  [
+                     {
+                         "Dim_Month[month]":  0,
+                         "Dim_Month[month_label]":  "Bulan 0",
+                         "[Applications]":  132440,
+                         "[Frauds]":  1500,
+                         "[FraudRate]":  0.011325883418906675,
+                         "[RiskLift]":  1.0269184349357761
+                     },
+                     {
+                         "Dim_Month[month]":  1,
+                         "Dim_Month[month_label]":  "Bulan 1",
+                         "[Applications]":  127620,
+                         "[Frauds]":  1198,
+                         "[FraudRate]":  0.009387243378780755,
+                         "[RiskLift]":  0.85114184230490109
+                     },
+                     {
+                         "Dim_Month[month]":  2,
+                         "Dim_Month[month_label]":  "Bulan 2",
+                         "[Applications]":  136979,
+                         "[Frauds]":  1198,
+                         "[FraudRate]":  0.0087458661546660436,
+                         "[RiskLift]":  0.79298813624680775
+                     },
+                     {
+                         "Dim_Month[month]":  3,
+                         "Dim_Month[month_label]":  "Bulan 3",
+                         "[Applications]":  150936,
+                         "[Frauds]":  1392,
+                         "[FraudRate]":  0.0092224519001431072,
+                         "[RiskLift]":  0.836200190420084
+                     },
+                     {
+                         "Dim_Month[month]":  4,
+                         "Dim_Month[month_label]":  "Bulan 4",
+                         "[Applications]":  127691,
+                         "[Frauds]":  1452,
+                         "[FraudRate]":  0.011371200789405674,
+                         "[RiskLift]":  1.0310273632610094
+                     },
+                     {
+                         "Dim_Month[month]":  5,
+                         "Dim_Month[month_label]":  "Bulan 5",
+                         "[Applications]":  119323,
+                         "[Frauds]":  1411,
+                         "[FraudRate]":  0.011825046302892149,
+                         "[RiskLift]":  1.07217755942444
+                     },
+                     {
+                         "Dim_Month[month]":  6,
+                         "Dim_Month[month_label]":  "Bulan 6",
+                         "[Applications]":  108168,
+                         "[Frauds]":  1450,
+                         "[FraudRate]":  0.013405073589231566,
+                         "[RiskLift]":  1.2154387151356936
+                     },
+                     {
+                         "Dim_Month[month]":  7,
+                         "Dim_Month[month_label]":  "Bulan 7",
+                         "[Applications]":  96843,
+                         "[Frauds]":  1428,
+                         "[FraudRate]":  0.014745515938167962,
+                         "[RiskLift]":  1.3369766921904036
+                     }
+                 ],
+    "by_risk_segment":  [
+                            {
+                                "Fact_Applications[risk_segment]":  "Medium Risk (3-4 Sinyal)",
+                                "[Applications]":  504682,
+                                "[Frauds]":  3513,
+                                "[FraudRate]":  0.0069608188918962831,
+                                "[RiskLift]":  0.63113780867678693,
+                                "[FraudExposure]":  1396140
+                            },
+                            {
+                                "Fact_Applications[risk_segment]":  "High Risk (\u003e=5 Sinyal)",
+                                "[Applications]":  174170,
+                                "[Frauds]":  7017,
+                                "[FraudRate]":  0.04028822414882012,
+                                "[RiskLift]":  3.6529353657466785,
+                                "[FraudExposure]":  7674570
+                            },
+                            {
+                                "Fact_Applications[risk_segment]":  "Low Risk (0-2 Sinyal)",
+                                "[Applications]":  321148,
+                                "[Frauds]":  499,
+                                "[FraudRate]":  0.0015538007398458033,
+                                "[RiskLift]":  0.14088319338523919,
+                                "[FraudExposure]":  127330
+                            }
+                        ],
+    "kpis":  [
+                 {
+                     "[Total Applications]":  1000000,
+                     "[Total Fraud Cases]":  11029,
+                     "[Fraud Rate]":  0.011029,
+                     "[Total Credit Exposure]":  515851010,
+                     "[Fraud Credit Exposure]":  9198040,
+                     "[Fraud Exposure Share]":  0.017830807387582706,
+                     "[Avg Credit Limit Fraud]":  833.98676217245441,
+                     "[Avg Credit Risk Fraud]":  177.59035270650105
+                 }
+             ],
+    "by_housing":  [
+                       {
+                           "Fact_Applications[housing_status]":  "BC",
+                           "[Applications]":  372143,
+                           "[Frauds]":  2288,
+                           "[FraudRate]":  0.0061481742233496263
+                       },
+                       {
+                           "Fact_Applications[housing_status]":  "BE",
+                           "[Applications]":  169135,
+                           "[Frauds]":  582,
+                           "[FraudRate]":  0.0034410382239039822
+                       },
+                       {
+                           "Fact_Applications[housing_status]":  "BD",
+                           "[Applications]":  26161,
+                           "[Frauds]":  226,
+                           "[FraudRate]":  0.0086388135010129589
+                       },
+                       {
+                           "Fact_Applications[housing_status]":  "BA",
+                           "[Applications]":  169675,
+                           "[Frauds]":  6357,
+                           "[FraudRate]":  0.0374657433328422
+                       },
+                       {
+                           "Fact_Applications[housing_status]":  "BB",
+                           "[Applications]":  260965,
+                           "[Frauds]":  1568,
+                           "[FraudRate]":  0.0060084685685819934
+                       },
+                       {
+                           "Fact_Applications[housing_status]":  "BF",
+                           "[Applications]":  1669,
+                           "[Frauds]":  7,
+                           "[FraudRate]":  0.0041941282204913119
+                       },
+                       {
+                           "Fact_Applications[housing_status]":  "BG",
+                           "[Applications]":  252,
+                           "[Frauds]":  1,
+                           "[FraudRate]":  0.003968253968253968
+                       }
+                   ],
+    "by_device_os":  [
+                         {
+                             "Fact_Applications[device_os]":  "linux",
+                             "[Applications]":  332712,
+                             "[Frauds]":  1715,
+                             "[FraudRate]":  0.0051546081896655365
+                         },
+                         {
+                             "Fact_Applications[device_os]":  "other",
+                             "[Applications]":  342728,
+                             "[Frauds]":  1974,
+                             "[FraudRate]":  0.0057596694755024389
+                         },
+                         {
+                             "Fact_Applications[device_os]":  "windows",
+                             "[Applications]":  263506,
+                             "[Frauds]":  6507,
+                             "[FraudRate]":  0.024693934862963271
+                         },
+                         {
+                             "Fact_Applications[device_os]":  "x11",
+                             "[Applications]":  7228,
+                             "[Frauds]":  81,
+                             "[FraudRate]":  0.011206419479800774
+                         },
+                         {
+                             "Fact_Applications[device_os]":  "macintosh",
+                             "[Applications]":  53826,
+                             "[Frauds]":  752,
+                             "[FraudRate]":  0.013970943410247835
+                         }
+                     ]
+}

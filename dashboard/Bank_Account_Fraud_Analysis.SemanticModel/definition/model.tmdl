@@ -1,0 +1,16 @@
+model Model
+	culture: en-US
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	sourceQueryCulture: en-US
+	dataAccessOptions
+		legacyRedirects
+		returnErrorValuesAsNull
+
+annotation PBI_QueryOrder = ["Fact_Applications","Dim_Month","Variant_Benchmark"]
+
+annotation PBI_ProTooling = ["DevMode"]
+
+ref table Fact_Applications
+ref table Dim_Month
+ref table Variant_Benchmark
+

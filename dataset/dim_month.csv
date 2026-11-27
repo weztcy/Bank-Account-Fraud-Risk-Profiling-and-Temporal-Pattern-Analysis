@@ -1,0 +1,9 @@
+month,month_label,month_period,total_applications,total_frauds,total_credit_exposure,fraud_credit_exposure,fraud_rate_pct
+0,Bulan 0,Periode Awal (M0-M3),132440,1500,78334510.0,1276810.0,1.1326
+1,Bulan 1,Periode Awal (M0-M3),127620,1198,66741080.0,913530.0,0.9387
+2,Bulan 2,Periode Awal (M0-M3),136979,1198,61846300.0,928270.0,0.8746
+3,Bulan 3,Periode Awal (M0-M3),150936,1392,88976670.0,1380580.0,0.9222
+4,Bulan 4,Periode Akhir (M4-M7),127691,1452,64818280.0,1291950.0,1.1371
+5,Bulan 5,Periode Akhir (M4-M7),119323,1411,57128770.0,1089930.0,1.1825
+6,Bulan 6,Periode Akhir (M4-M7),108168,1450,52909660.0,1154130.0,1.3405
+7,Bulan 7,Periode Akhir (M4-M7),96843,1428,45095740.0,1162840.0,1.4746

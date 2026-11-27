@@ -1,0 +1,250 @@
+table Fact_Applications
+	lineageTag: 050fa8ca-6ace-48ce-986a-3a2e0d148dec
+
+	measure 'Total Applications' = COUNTROWS ( Fact_Applications )
+		formatString: #,##0
+		lineageTag: 1bcfc68c-cc02-4ca3-85b8-fc1cf205debe
+
+	measure 'Total Fraud Cases' = SUM ( Fact_Applications[fraud_bool] )
+		formatString: #,##0
+		lineageTag: f04e8f94-e9fb-4191-b289-cc28ec5e70d7
+
+	measure 'Fraud Rate' = DIVIDE ( [Total Fraud Cases], [Total Applications], 0 )
+		formatString: 0.00%
+		lineageTag: ba0c81c4-d20a-4242-bba6-e3dc2b57f5fa
+
+	measure 'Baseline Fraud Rate' = CALCULATE ( [Fraud Rate], ALL ( Fact_Applications ), ALL ( Dim_Month ) )
+		formatString: 0.00%
+		lineageTag: eef108fa-1b85-4529-9df4-91a38acb500e
+
+	measure 'Risk Lift' = DIVIDE ( [Fraud Rate], [Baseline Fraud Rate], 0 )
+		formatString: 0.00"x"
+		lineageTag: 86ed93dd-f8d1-41f1-8f28-7509d0f75eef
+
+	measure 'Fraud Share' = DIVIDE ( [Total Fraud Cases], CALCULATE ( [Total Fraud Cases], ALL ( Fact_Applications ), ALL ( Dim_Month ) ), 0 )
+		formatString: 0.0%
+		lineageTag: 0f85a68d-7071-405f-96ee-ec7f4f5440de
+
+	measure 'Total Credit Exposure' = SUM ( Fact_Applications[proposed_credit_limit] )
+		formatString: #,##0
+		lineageTag: 8f04798a-b9d5-4ac6-af10-85cdaedbde4c
+
+	measure 'Fraud Credit Exposure' = CALCULATE ( SUM ( Fact_Applications[proposed_credit_limit] ), Fact_Applications[fraud_bool] = 1 )
+		formatString: #,##0
+		lineageTag: a81f98b6-a02d-412c-840c-5126b7bb61fa
+
+	measure 'Fraud Exposure Share' = DIVIDE ( [Fraud Credit Exposure], [Total Credit Exposure], 0 )
+		formatString: 0.00%
+		lineageTag: 3bc1ccaa-2277-48b5-a0a8-9a88311a3e43
+
+	measure 'Avg Credit Limit Fraud' = CALCULATE ( AVERAGE ( Fact_Applications[proposed_credit_limit] ), Fact_Applications[fraud_bool] = 1 )
+		formatString: #,##0
+		lineageTag: 86ebef2a-7907-48c8-9221-cd4159f37544
+
+	measure 'Avg Credit Risk Fraud' = CALCULATE ( AVERAGE ( Fact_Applications[credit_risk_score] ), Fact_Applications[fraud_bool] = 1 )
+		formatString: #,##0.0
+		lineageTag: cd87e296-529d-4a22-86a7-0807033d5c59
+
+	column application_id
+		dataType: int64
+		lineageTag: a49a6854-b0fe-4f7a-96bc-f398bf9ff627
+		summarizeBy: none
+		sourceColumn: application_id
+
+	column month
+		dataType: int64
+		lineageTag: d17f9946-86f4-456d-a65b-4d3f0884f65f
+		summarizeBy: none
+		sourceColumn: month
+
+	column fraud_bool
+		dataType: int64
+		lineageTag: 7bc10af5-bb3e-4146-ac15-6ebcd1ae7103
+		summarizeBy: sum
+		sourceColumn: fraud_bool
+
+	column fraud_status
+		dataType: string
+		lineageTag: ebcea6e3-0b22-44e0-ba5a-6cd06c2533e5
+		summarizeBy: none
+		sourceColumn: fraud_status
+
+	column income
+		dataType: double
+		lineageTag: 7ab5f01b-36f0-440f-a87a-4d6c3216c898
+		summarizeBy: none
+		sourceColumn: income
+
+	column income_tier
+		dataType: string
+		lineageTag: 8eee729d-8c98-47e3-bc35-b9ed80a93464
+		summarizeBy: none
+		sourceColumn: income_tier
+
+	column customer_age
+		dataType: int64
+		lineageTag: 1b45c09f-6b8a-4dbe-ac83-d159be9bce79
+		summarizeBy: none
+		sourceColumn: customer_age
+
+	column age_group
+		dataType: string
+		lineageTag: d34900f3-e65e-40bf-b2c6-5beea31a9c0b
+		summarizeBy: none
+		sourceColumn: age_group
+
+	column credit_risk_score
+		dataType: int64
+		lineageTag: 8eac95d0-9363-48b6-ac27-aa53c560006f
+		summarizeBy: none
+		sourceColumn: credit_risk_score
+
+	column credit_risk_tier
+		dataType: string
+		lineageTag: c67f4535-fa34-4761-bf1f-3f4e71167fb9
+		summarizeBy: none
+		sourceColumn: credit_risk_tier
+
+	column proposed_credit_limit
+		dataType: double
+		lineageTag: 94a6cedc-3d02-4761-b6a3-fd1f0939803c
+		summarizeBy: sum
+		sourceColumn: proposed_credit_limit
+
+	column credit_limit_tier
+		dataType: string
+		lineageTag: 3c6ade3e-cc5c-46e1-be45-acc3ce5cc233
+		summarizeBy: none
+		sourceColumn: credit_limit_tier
+
+	column name_email_similarity
+		dataType: double
+		lineageTag: a7123a80-2e17-4dfa-945b-c2bd9efb8317
+		summarizeBy: none
+		sourceColumn: name_email_similarity
+
+	column name_email_sim_tier
+		dataType: string
+		lineageTag: 70783a24-2553-4ac4-8a24-c6d3abe1b7b5
+		summarizeBy: none
+		sourceColumn: name_email_sim_tier
+
+	column housing_status
+		dataType: string
+		lineageTag: 11a18708-be6a-4ac8-9641-a1e07f0e398c
+		summarizeBy: none
+		sourceColumn: housing_status
+
+	column device_os
+		dataType: string
+		lineageTag: 27a7d358-c5f9-41fa-a23d-c553d7181866
+		summarizeBy: none
+		sourceColumn: device_os
+
+	column employment_status
+		dataType: string
+		lineageTag: 549fcd67-17d8-4c5b-a675-cd495808c875
+		summarizeBy: none
+		sourceColumn: employment_status
+
+	column payment_type
+		dataType: string
+		lineageTag: dc4c1063-14ff-466b-ab39-b6f3121e12c1
+		summarizeBy: none
+		sourceColumn: payment_type
+
+	column source
+		dataType: string
+		lineageTag: 652a7503-1c20-4e6b-81c7-2c0da8d526af
+		summarizeBy: none
+		sourceColumn: source
+
+	column velocity_6h
+		dataType: double
+		lineageTag: 15f1e374-c8fe-42c3-830d-a5348635e177
+		summarizeBy: none
+		sourceColumn: velocity_6h
+
+	column velocity_6h_tier
+		dataType: string
+		lineageTag: 9456ce18-d091-4d8c-bf65-b672f32a8371
+		summarizeBy: none
+		sourceColumn: velocity_6h_tier
+
+	column session_length_in_minutes
+		dataType: double
+		lineageTag: 0a8f4e23-ef3e-46ee-a61d-a59263a01e57
+		summarizeBy: none
+		sourceColumn: session_length_in_minutes
+
+	column session_length_tier
+		dataType: string
+		lineageTag: 7df5e836-8714-45b8-952f-0367e880cd95
+		summarizeBy: none
+		sourceColumn: session_length_tier
+
+	column email_type_label
+		dataType: string
+		lineageTag: e0e164ce-7d7a-4883-a2f4-1968cb0d464d
+		summarizeBy: none
+		sourceColumn: email_type_label
+
+	column foreign_request_label
+		dataType: string
+		lineageTag: a7b7c1d8-4497-4ec9-9b0d-c0486ce2a5de
+		summarizeBy: none
+		sourceColumn: foreign_request_label
+
+	column keep_alive_label
+		dataType: string
+		lineageTag: 87ba7e32-ae7f-4fa9-b9ce-43c83f0e74cb
+		summarizeBy: none
+		sourceColumn: keep_alive_label
+
+	column has_other_cards_label
+		dataType: string
+		lineageTag: da8ba857-3e24-4aca-843e-b14532aa3a29
+		summarizeBy: none
+		sourceColumn: has_other_cards_label
+
+	column phone_home_label
+		dataType: string
+		lineageTag: 2a5dddad-6ba0-4f34-9c1a-0930774c73c4
+		summarizeBy: none
+		sourceColumn: phone_home_label
+
+	column prev_address_label
+		dataType: string
+		lineageTag: b4eff577-7e70-40a8-9b0f-46a8ab99ee6a
+		summarizeBy: none
+		sourceColumn: prev_address_label
+
+	column bank_history_label
+		dataType: string
+		lineageTag: f351c269-68f1-4b62-95de-96d61cf5ac8e
+		summarizeBy: none
+		sourceColumn: bank_history_label
+
+	column risk_signal_count
+		dataType: int64
+		lineageTag: 68a7032a-7c39-4a20-93ad-b7807c74b866
+		summarizeBy: none
+		sourceColumn: risk_signal_count
+
+	column risk_segment
+		dataType: string
+		lineageTag: 8bdded0f-12db-4c71-9d8c-55f8aa60414e
+		summarizeBy: none
+		sourceColumn: risk_segment
+
+	partition Fact_Applications = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents("D:\Business_Intelligence_Datasets\03. Power BI\10_bank-account-fraud-dataset-neurips-2022\dataset\base_transformed.csv"), [Delimiter=",", Columns=60, Encoding=65001, QuoteStyle=QuoteStyle.None]),
+				    PromotedHeaders = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    SelectedColumns = Table.SelectColumns(PromotedHeaders, {"application_id", "month", "fraud_bool", "fraud_status", "income", "income_tier", "customer_age", "age_group", "credit_risk_score", "credit_risk_tier", "proposed_credit_limit", "credit_limit_tier", "name_email_similarity", "name_email_sim_tier", "housing_status", "device_os", "employment_status", "payment_type", "source", "velocity_6h", "velocity_6h_tier", "session_length_in_minutes", "session_length_tier", "email_type_label", "foreign_request_label", "keep_alive_label", "has_other_cards_label", "phone_home_label", "prev_address_label", "bank_history_label", "risk_signal_count", "risk_segment"}),
+				    ChangedTypes = Table.TransformColumnTypes(SelectedColumns, {{"application_id", Int64.Type}, {"month", Int64.Type}, {"fraud_bool", Int64.Type}, {"fraud_status", type text}, {"income", type number}, {"income_tier", type text}, {"customer_age", Int64.Type}, {"age_group", type text}, {"credit_risk_score", Int64.Type}, {"credit_risk_tier", type text}, {"proposed_credit_limit", type number}, {"credit_limit_tier", type text}, {"name_email_similarity", type number}, {"name_email_sim_tier", type text}, {"housing_status", type text}, {"device_os", type text}, {"employment_status", type text}, {"payment_type", type text}, {"source", type text}, {"velocity_6h", type number}, {"velocity_6h_tier", type text}, {"session_length_in_minutes", type number}, {"session_length_tier", type text}, {"email_type_label", type text}, {"foreign_request_label", type text}, {"keep_alive_label", type text}, {"has_other_cards_label", type text}, {"phone_home_label", type text}, {"prev_address_label", type text}, {"bank_history_label", type text}, {"risk_signal_count", Int64.Type}, {"risk_segment", type text}}, "en-US")
+				in
+				    ChangedTypes
+

@@ -1,0 +1,139 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
+  "name": "b60d12d858ef47c8b",
+  "position": {
+    "x": 16,
+    "y": 732,
+    "z": 15000,
+    "height": 156,
+    "width": 778,
+    "tabOrder": 15000
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "Insight Utama & Temuan Kunci",
+                    "textStyle": {
+                      "fontWeight": "bold",
+                      "fontSize": "10.5pt",
+                      "color": "#38BDF8",
+                      "fontFamily": "Segoe UI"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "\u2022 Konsentrasi Risiko Tinggi: Segmen High Risk (>=5 Sinyal) hanya 17,4% aplikasi namun menyumbang 63,6% kasus fraud (4,03% fraud rate, 3,65x baseline) & 83,4% eksposur kredit berisiko.",
+                    "textStyle": {
+                      "fontSize": "8.5pt",
+                      "color": "#E2E8F0",
+                      "fontFamily": "Segoe UI"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "\u2022 Pendorong Dominan & Irisan Kritis: Housing 'BA' (3,75%) dan Device OS 'windows' (2,47%) bertemu pada irisan BA+Windows (5,8% volume) yang menampung 35,5% dari seluruh fraud (6,76% rate).",
+                    "textStyle": {
+                      "fontSize": "8.5pt",
+                      "color": "#E2E8F0",
+                      "fontFamily": "Segoe UI"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "\u2022 Eskalasi Temporal: Fraud rate melonjak +68,6% relatif dari 0,87% (Bulan 2) ke 1,47% (Bulan 7) seiring kenaikan pangsa BA dan skor risiko kredit meski volume aplikasi turun.",
+                    "textStyle": {
+                      "fontSize": "8.5pt",
+                      "color": "#E2E8F0",
+                      "fontFamily": "Segoe UI"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "background": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#0F172A'"
+                    }
+                  }
+                }
+              }
+            },
+            "transparency": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "border": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#1E293B'"
+                    }
+                  }
+                }
+              }
+            },
+            "radius": {
+              "expr": {
+                "Literal": {
+                  "Value": "8D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

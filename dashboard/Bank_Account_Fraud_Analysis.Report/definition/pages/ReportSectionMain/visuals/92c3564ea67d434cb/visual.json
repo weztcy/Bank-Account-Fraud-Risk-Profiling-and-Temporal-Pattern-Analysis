@@ -1,0 +1,139 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
+  "name": "92c3564ea67d434cb",
+  "position": {
+    "x": 806,
+    "y": 732,
+    "z": 16000,
+    "height": 156,
+    "width": 778,
+    "tabOrder": 16000
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "Rekomendasi Bisnis & Catatan Data",
+                    "textStyle": {
+                      "fontWeight": "bold",
+                      "fontSize": "10.5pt",
+                      "color": "#10B981",
+                      "fontFamily": "Segoe UI"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "\u2022 Prioritas Skrining: Terapkan verifikasi berlapis / manual review pada segmen High Risk (>=5 Sinyal), terutama pengajuan limit Ekspansi (>1200) yang menguasai 70,9% eksposur fraud.",
+                    "textStyle": {
+                      "fontSize": "8.5pt",
+                      "color": "#E2E8F0",
+                      "fontFamily": "Segoe UI"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "\u2022 Adaptive Rule Tuning: Kalibrasi ulang ambang batas tiap periode karena benchmark Variant III\u2013V menunjukkan lonjakan fraud dapat bergeser ke Bulan 3\u20134 (1,57%).",
+                    "textStyle": {
+                      "fontSize": "8.5pt",
+                      "color": "#E2E8F0",
+                      "fontFamily": "Segoe UI"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "\u2022 Catatan & Batasan: Kode BA\u2013BG/CA\u2013CG/AA\u2013AE bersifat anonim; bulan berbentuk indeks 0\u20137; seluruh temuan merupakan asosiasi deskriptif, bukan hubungan kausal.",
+                    "textStyle": {
+                      "fontSize": "8.5pt",
+                      "color": "#94A3B8",
+                      "fontFamily": "Segoe UI"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "background": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#0F172A'"
+                    }
+                  }
+                }
+              }
+            },
+            "transparency": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "border": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#1E293B'"
+                    }
+                  }
+                }
+              }
+            },
+            "radius": {
+              "expr": {
+                "Literal": {
+                  "Value": "8D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

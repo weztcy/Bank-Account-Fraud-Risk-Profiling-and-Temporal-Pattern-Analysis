@@ -1,0 +1,62 @@
+table Dim_Month
+	lineageTag: a8c94c93-1a0a-4757-9bac-82c9c9c84255
+
+	column month
+		dataType: int64
+		lineageTag: 2a7dd164-4ef2-4c04-aa01-c776aa1a8a61
+		summarizeBy: none
+		sourceColumn: month
+
+	column month_label
+		dataType: string
+		lineageTag: a2b71cf5-827e-400e-a5c9-fe4df1af5479
+		summarizeBy: none
+		sourceColumn: month_label
+		sortByColumn: month
+
+	column month_period
+		dataType: string
+		lineageTag: c0a7b18a-5022-4cdc-8e03-63668ad6a84c
+		summarizeBy: none
+		sourceColumn: month_period
+
+	column total_applications
+		dataType: int64
+		lineageTag: 71ed3e2a-273a-4176-b1f3-55f0f8236a67
+		summarizeBy: none
+		sourceColumn: total_applications
+
+	column total_frauds
+		dataType: int64
+		lineageTag: 27e02c14-bda6-4c9a-a5dc-0fad8888564b
+		summarizeBy: none
+		sourceColumn: total_frauds
+
+	column total_credit_exposure
+		dataType: double
+		lineageTag: af61859c-0e45-45c7-8a8f-188d40519def
+		summarizeBy: none
+		sourceColumn: total_credit_exposure
+
+	column fraud_credit_exposure
+		dataType: double
+		lineageTag: 493ee63e-d400-4abe-9e76-3743a336d7e7
+		summarizeBy: none
+		sourceColumn: fraud_credit_exposure
+
+	column fraud_rate_pct
+		dataType: double
+		lineageTag: a08d84d1-0c82-4c9b-82ff-d8bf8a1e37cf
+		summarizeBy: none
+		sourceColumn: fraud_rate_pct
+
+	partition Dim_Month = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents("D:\Business_Intelligence_Datasets\03. Power BI\10_bank-account-fraud-dataset-neurips-2022\dataset\dim_month.csv"), [Delimiter=",", Columns=8, Encoding=65001, QuoteStyle=QuoteStyle.None]),
+				    PromotedHeaders = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    ChangedTypes = Table.TransformColumnTypes(PromotedHeaders, {{"month", Int64.Type}, {"month_label", type text}, {"month_period", type text}, {"total_applications", Int64.Type}, {"total_frauds", Int64.Type}, {"total_credit_exposure", type number}, {"fraud_credit_exposure", type number}, {"fraud_rate_pct", type number}}, "en-US")
+				in
+				    ChangedTypes
+

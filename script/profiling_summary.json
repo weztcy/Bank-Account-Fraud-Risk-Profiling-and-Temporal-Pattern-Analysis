@@ -1,0 +1,1609 @@
+{
+  "variants": {
+    "Base.csv": {
+      "rows": 1000000,
+      "columns": 32,
+      "column_names": [
+        "fraud_bool",
+        "income",
+        "name_email_similarity",
+        "prev_address_months_count",
+        "current_address_months_count",
+        "customer_age",
+        "days_since_request",
+        "intended_balcon_amount",
+        "payment_type",
+        "zip_count_4w",
+        "velocity_6h",
+        "velocity_24h",
+        "velocity_4w",
+        "bank_branch_count_8w",
+        "date_of_birth_distinct_emails_4w",
+        "employment_status",
+        "credit_risk_score",
+        "email_is_free",
+        "housing_status",
+        "phone_home_valid",
+        "phone_mobile_valid",
+        "bank_months_count",
+        "has_other_cards",
+        "proposed_credit_limit",
+        "foreign_request",
+        "source",
+        "session_length_in_minutes",
+        "device_os",
+        "keep_alive_session",
+        "device_distinct_emails_8w",
+        "device_fraud_count",
+        "month"
+      ],
+      "fraud_count": 11029,
+      "fraud_rate_pct": 1.1029,
+      "months": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "duplicate_rows": 0,
+      "total_nulls": 0,
+      "monthly_fraud": [
+        {
+          "month": 0,
+          "applications": 132440,
+          "frauds": 1500,
+          "fraud_rate_pct": 1.1326
+        },
+        {
+          "month": 1,
+          "applications": 127620,
+          "frauds": 1198,
+          "fraud_rate_pct": 0.9387
+        },
+        {
+          "month": 2,
+          "applications": 136979,
+          "frauds": 1198,
+          "fraud_rate_pct": 0.8746
+        },
+        {
+          "month": 3,
+          "applications": 150936,
+          "frauds": 1392,
+          "fraud_rate_pct": 0.9222
+        },
+        {
+          "month": 4,
+          "applications": 127691,
+          "frauds": 1452,
+          "fraud_rate_pct": 1.1371
+        },
+        {
+          "month": 5,
+          "applications": 119323,
+          "frauds": 1411,
+          "fraud_rate_pct": 1.1825
+        },
+        {
+          "month": 6,
+          "applications": 108168,
+          "frauds": 1450,
+          "fraud_rate_pct": 1.3405
+        },
+        {
+          "month": 7,
+          "applications": 96843,
+          "frauds": 1428,
+          "fraud_rate_pct": 1.4746
+        }
+      ]
+    },
+    "Variant I.csv": {
+      "rows": 1000000,
+      "columns": 32,
+      "column_names": [
+        "fraud_bool",
+        "income",
+        "name_email_similarity",
+        "prev_address_months_count",
+        "current_address_months_count",
+        "customer_age",
+        "days_since_request",
+        "intended_balcon_amount",
+        "payment_type",
+        "zip_count_4w",
+        "velocity_6h",
+        "velocity_24h",
+        "velocity_4w",
+        "bank_branch_count_8w",
+        "date_of_birth_distinct_emails_4w",
+        "employment_status",
+        "credit_risk_score",
+        "email_is_free",
+        "housing_status",
+        "phone_home_valid",
+        "phone_mobile_valid",
+        "bank_months_count",
+        "has_other_cards",
+        "proposed_credit_limit",
+        "foreign_request",
+        "source",
+        "session_length_in_minutes",
+        "device_os",
+        "keep_alive_session",
+        "device_distinct_emails_8w",
+        "device_fraud_count",
+        "month"
+      ],
+      "fraud_count": 11029,
+      "fraud_rate_pct": 1.1029,
+      "months": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "duplicate_rows": 0,
+      "total_nulls": 0,
+      "monthly_fraud": [
+        {
+          "month": 0,
+          "applications": 132440,
+          "frauds": 1500,
+          "fraud_rate_pct": 1.1326
+        },
+        {
+          "month": 1,
+          "applications": 127620,
+          "frauds": 1198,
+          "fraud_rate_pct": 0.9387
+        },
+        {
+          "month": 2,
+          "applications": 136979,
+          "frauds": 1198,
+          "fraud_rate_pct": 0.8746
+        },
+        {
+          "month": 3,
+          "applications": 150938,
+          "frauds": 1392,
+          "fraud_rate_pct": 0.9222
+        },
+        {
+          "month": 4,
+          "applications": 127691,
+          "frauds": 1452,
+          "fraud_rate_pct": 1.1371
+        },
+        {
+          "month": 5,
+          "applications": 119322,
+          "frauds": 1411,
+          "fraud_rate_pct": 1.1825
+        },
+        {
+          "month": 6,
+          "applications": 108168,
+          "frauds": 1450,
+          "fraud_rate_pct": 1.3405
+        },
+        {
+          "month": 7,
+          "applications": 96842,
+          "frauds": 1428,
+          "fraud_rate_pct": 1.4746
+        }
+      ]
+    },
+    "Variant II.csv": {
+      "rows": 1000000,
+      "columns": 32,
+      "column_names": [
+        "fraud_bool",
+        "income",
+        "name_email_similarity",
+        "prev_address_months_count",
+        "current_address_months_count",
+        "customer_age",
+        "days_since_request",
+        "intended_balcon_amount",
+        "payment_type",
+        "zip_count_4w",
+        "velocity_6h",
+        "velocity_24h",
+        "velocity_4w",
+        "bank_branch_count_8w",
+        "date_of_birth_distinct_emails_4w",
+        "employment_status",
+        "credit_risk_score",
+        "email_is_free",
+        "housing_status",
+        "phone_home_valid",
+        "phone_mobile_valid",
+        "bank_months_count",
+        "has_other_cards",
+        "proposed_credit_limit",
+        "foreign_request",
+        "source",
+        "session_length_in_minutes",
+        "device_os",
+        "keep_alive_session",
+        "device_distinct_emails_8w",
+        "device_fraud_count",
+        "month"
+      ],
+      "fraud_count": 11029,
+      "fraud_rate_pct": 1.1029,
+      "months": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "duplicate_rows": 0,
+      "total_nulls": 0,
+      "monthly_fraud": [
+        {
+          "month": 0,
+          "applications": 132440,
+          "frauds": 1500,
+          "fraud_rate_pct": 1.1326
+        },
+        {
+          "month": 1,
+          "applications": 127620,
+          "frauds": 1198,
+          "fraud_rate_pct": 0.9387
+        },
+        {
+          "month": 2,
+          "applications": 136978,
+          "frauds": 1198,
+          "fraud_rate_pct": 0.8746
+        },
+        {
+          "month": 3,
+          "applications": 150937,
+          "frauds": 1392,
+          "fraud_rate_pct": 0.9222
+        },
+        {
+          "month": 4,
+          "applications": 127691,
+          "frauds": 1452,
+          "fraud_rate_pct": 1.1371
+        },
+        {
+          "month": 5,
+          "applications": 119324,
+          "frauds": 1411,
+          "fraud_rate_pct": 1.1825
+        },
+        {
+          "month": 6,
+          "applications": 108168,
+          "frauds": 1450,
+          "fraud_rate_pct": 1.3405
+        },
+        {
+          "month": 7,
+          "applications": 96842,
+          "frauds": 1428,
+          "fraud_rate_pct": 1.4746
+        }
+      ]
+    },
+    "Variant III.csv": {
+      "rows": 1000000,
+      "columns": 34,
+      "column_names": [
+        "fraud_bool",
+        "income",
+        "name_email_similarity",
+        "prev_address_months_count",
+        "current_address_months_count",
+        "customer_age",
+        "days_since_request",
+        "intended_balcon_amount",
+        "payment_type",
+        "zip_count_4w",
+        "velocity_6h",
+        "velocity_24h",
+        "velocity_4w",
+        "bank_branch_count_8w",
+        "date_of_birth_distinct_emails_4w",
+        "employment_status",
+        "credit_risk_score",
+        "email_is_free",
+        "housing_status",
+        "phone_home_valid",
+        "phone_mobile_valid",
+        "bank_months_count",
+        "has_other_cards",
+        "proposed_credit_limit",
+        "foreign_request",
+        "source",
+        "session_length_in_minutes",
+        "device_os",
+        "keep_alive_session",
+        "device_distinct_emails_8w",
+        "device_fraud_count",
+        "month",
+        "x1",
+        "x2"
+      ],
+      "fraud_count": 11030,
+      "fraud_rate_pct": 1.103,
+      "months": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "duplicate_rows": 0,
+      "total_nulls": 0,
+      "monthly_fraud": [
+        {
+          "month": 0,
+          "applications": 80026,
+          "frauds": 936,
+          "fraud_rate_pct": 1.1696
+        },
+        {
+          "month": 1,
+          "applications": 105278,
+          "frauds": 938,
+          "fraud_rate_pct": 0.891
+        },
+        {
+          "month": 2,
+          "applications": 142613,
+          "frauds": 1044,
+          "fraud_rate_pct": 0.7321
+        },
+        {
+          "month": 3,
+          "applications": 156546,
+          "frauds": 2136,
+          "fraud_rate_pct": 1.3645
+        },
+        {
+          "month": 4,
+          "applications": 126369,
+          "frauds": 1982,
+          "fraud_rate_pct": 1.5684
+        },
+        {
+          "month": 5,
+          "applications": 147496,
+          "frauds": 1342,
+          "fraud_rate_pct": 0.9099
+        },
+        {
+          "month": 6,
+          "applications": 136092,
+          "frauds": 1668,
+          "fraud_rate_pct": 1.2256
+        },
+        {
+          "month": 7,
+          "applications": 105580,
+          "frauds": 984,
+          "fraud_rate_pct": 0.932
+        }
+      ]
+    },
+    "Variant IV.csv": {
+      "rows": 1000000,
+      "columns": 32,
+      "column_names": [
+        "fraud_bool",
+        "income",
+        "name_email_similarity",
+        "prev_address_months_count",
+        "current_address_months_count",
+        "customer_age",
+        "days_since_request",
+        "intended_balcon_amount",
+        "payment_type",
+        "zip_count_4w",
+        "velocity_6h",
+        "velocity_24h",
+        "velocity_4w",
+        "bank_branch_count_8w",
+        "date_of_birth_distinct_emails_4w",
+        "employment_status",
+        "credit_risk_score",
+        "email_is_free",
+        "housing_status",
+        "phone_home_valid",
+        "phone_mobile_valid",
+        "bank_months_count",
+        "has_other_cards",
+        "proposed_credit_limit",
+        "foreign_request",
+        "source",
+        "session_length_in_minutes",
+        "device_os",
+        "keep_alive_session",
+        "device_distinct_emails_8w",
+        "device_fraud_count",
+        "month"
+      ],
+      "fraud_count": 11030,
+      "fraud_rate_pct": 1.103,
+      "months": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "duplicate_rows": 0,
+      "total_nulls": 0,
+      "monthly_fraud": [
+        {
+          "month": 0,
+          "applications": 80026,
+          "frauds": 936,
+          "fraud_rate_pct": 1.1696
+        },
+        {
+          "month": 1,
+          "applications": 105277,
+          "frauds": 938,
+          "fraud_rate_pct": 0.891
+        },
+        {
+          "month": 2,
+          "applications": 142615,
+          "frauds": 1045,
+          "fraud_rate_pct": 0.7327
+        },
+        {
+          "month": 3,
+          "applications": 156544,
+          "frauds": 2135,
+          "fraud_rate_pct": 1.3638
+        },
+        {
+          "month": 4,
+          "applications": 126370,
+          "frauds": 1982,
+          "fraud_rate_pct": 1.5684
+        },
+        {
+          "month": 5,
+          "applications": 147496,
+          "frauds": 1342,
+          "fraud_rate_pct": 0.9099
+        },
+        {
+          "month": 6,
+          "applications": 136092,
+          "frauds": 1668,
+          "fraud_rate_pct": 1.2256
+        },
+        {
+          "month": 7,
+          "applications": 105580,
+          "frauds": 984,
+          "fraud_rate_pct": 0.932
+        }
+      ]
+    },
+    "Variant V.csv": {
+      "rows": 1000000,
+      "columns": 34,
+      "column_names": [
+        "fraud_bool",
+        "income",
+        "name_email_similarity",
+        "prev_address_months_count",
+        "current_address_months_count",
+        "customer_age",
+        "days_since_request",
+        "intended_balcon_amount",
+        "payment_type",
+        "zip_count_4w",
+        "velocity_6h",
+        "velocity_24h",
+        "velocity_4w",
+        "bank_branch_count_8w",
+        "date_of_birth_distinct_emails_4w",
+        "employment_status",
+        "credit_risk_score",
+        "email_is_free",
+        "housing_status",
+        "phone_home_valid",
+        "phone_mobile_valid",
+        "bank_months_count",
+        "has_other_cards",
+        "proposed_credit_limit",
+        "foreign_request",
+        "source",
+        "session_length_in_minutes",
+        "device_os",
+        "keep_alive_session",
+        "device_distinct_emails_8w",
+        "device_fraud_count",
+        "month",
+        "x1",
+        "x2"
+      ],
+      "fraud_count": 11030,
+      "fraud_rate_pct": 1.103,
+      "months": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "duplicate_rows": 0,
+      "total_nulls": 0,
+      "monthly_fraud": [
+        {
+          "month": 0,
+          "applications": 80026,
+          "frauds": 936,
+          "fraud_rate_pct": 1.1696
+        },
+        {
+          "month": 1,
+          "applications": 105278,
+          "frauds": 938,
+          "fraud_rate_pct": 0.891
+        },
+        {
+          "month": 2,
+          "applications": 142614,
+          "frauds": 1044,
+          "fraud_rate_pct": 0.732
+        },
+        {
+          "month": 3,
+          "applications": 156546,
+          "frauds": 2136,
+          "fraud_rate_pct": 1.3645
+        },
+        {
+          "month": 4,
+          "applications": 126368,
+          "frauds": 1982,
+          "fraud_rate_pct": 1.5684
+        },
+        {
+          "month": 5,
+          "applications": 147496,
+          "frauds": 1342,
+          "fraud_rate_pct": 0.9099
+        },
+        {
+          "month": 6,
+          "applications": 136092,
+          "frauds": 1668,
+          "fraud_rate_pct": 1.2256
+        },
+        {
+          "month": 7,
+          "applications": 105580,
+          "frauds": 984,
+          "fraud_rate_pct": 0.932
+        }
+      ]
+    }
+  },
+  "base_detail": {
+    "dtypes": {
+      "fraud_bool": "int64",
+      "income": "float64",
+      "name_email_similarity": "float64",
+      "prev_address_months_count": "int64",
+      "current_address_months_count": "int64",
+      "customer_age": "int64",
+      "days_since_request": "float64",
+      "intended_balcon_amount": "float64",
+      "payment_type": "str",
+      "zip_count_4w": "int64",
+      "velocity_6h": "float64",
+      "velocity_24h": "float64",
+      "velocity_4w": "float64",
+      "bank_branch_count_8w": "int64",
+      "date_of_birth_distinct_emails_4w": "int64",
+      "employment_status": "str",
+      "credit_risk_score": "int64",
+      "email_is_free": "int64",
+      "housing_status": "str",
+      "phone_home_valid": "int64",
+      "phone_mobile_valid": "int64",
+      "bank_months_count": "int64",
+      "has_other_cards": "int64",
+      "proposed_credit_limit": "float64",
+      "foreign_request": "int64",
+      "source": "str",
+      "session_length_in_minutes": "float64",
+      "device_os": "str",
+      "keep_alive_session": "int64",
+      "device_distinct_emails_8w": "int64",
+      "device_fraud_count": "int64",
+      "month": "int64"
+    },
+    "numeric_stats": {
+      "fraud_bool": {
+        "non_null": 1000000,
+        "nulls": 0,
+        "nunique": 2,
+        "min": 0.0,
+        "p01": 0.0,
+        "q25": 0.0,
+        "median": 0.0,
+        "mean": 0.011029,
+        "std": 0.104438,
+        "q75": 0.0,
+        "p99": 1.0,
+        "max": 1.0,
+        "neg_count": 0,
+        "neg_pct": 0.0,
+        "eq_neg1_count": 0,
+        "eq_neg1_pct": 0.0
+      },
+      "income": {
+        "non_null": 1000000,
+        "nulls": 0,
+        "nunique": 9,
+        "min": 0.1,
+        "p01": 0.1,
+        "q25": 0.3,
+        "median": 0.6,
+        "mean": 0.562696,
+        "std": 0.290343,
+        "q75": 0.8,
+        "p99": 0.9,
+        "max": 0.9,
+        "neg_count": 0,
+        "neg_pct": 0.0,
+        "eq_neg1_count": 0,
+        "eq_neg1_pct": 0.0
+      },
+      "name_email_similarity": {
+        "non_null": 1000000,
+        "nulls": 0,
+        "nunique": 998861,
+        "min": 1e-06,
+        "p01": 0.021672,
+        "q25": 0.225216,
+        "median": 0.492153,
+        "mean": 0.493694,
+        "std": 0.289125,
+        "q75": 0.755567,
+        "p99": 0.99747,
+        "max": 0.999999,
+        "neg_count": 0,
+        "neg_pct": 0.0,
+        "eq_neg1_count": 0,
+        "eq_neg1_pct": 0.0
+      },
+      "prev_address_months_count": {
+        "non_null": 1000000,
+        "nulls": 0,
+        "nunique": 374,
+        "min": -1.0,
+        "p01": -1.0,
+        "q25": -1.0,
+        "median": -1.0,
+        "mean": 16.718568,
+        "std": 44.04623,
+        "q75": 12.0,
+        "p99": 231.0,
+        "max": 383.0,
+        "neg_count": 712920,
+        "neg_pct": 71.292,
+        "eq_neg1_count": 712920,
+        "eq_neg1_pct": 71.292
+      },
+      "current_address_months_count": {
+        "non_null": 1000000,
+        "nulls": 0,
+        "nunique": 423,
+        "min": -1.0,
+        "p01": 0.0,
+        "q25": 19.0,
+        "median": 52.0,
+        "mean": 86.587867,
+        "std": 88.406599,
+        "q75": 130.0,
+        "p99": 370.0,
+        "max": 428.0,
+        "neg_count": 4254,
+        "neg_pct": 0.4254,
+        "eq_neg1_count": 4254,
+        "eq_neg1_pct": 0.4254
+      },
+      "customer_age": {
+        "non_null": 1000000,
+        "nulls": 0,
+        "nunique": 9,
+        "min": 10.0,
+        "p01": 10.0,
+        "q25": 20.0,
+        "median": 30.0,
+        "mean": 33.68908,
+        "std": 12.025799,
+        "q75": 40.0,
+        "p99": 60.0,
+        "max": 90.0,
+        "neg_count": 0,
+        "neg_pct": 0.0,
+        "eq_neg1_count": 0,
+        "eq_neg1_pct": 0.0
+      },
+      "days_since_request": {
+        "non_null": 1000000,
+        "nulls": 0,
+        "nunique": 989330,
+        "min": 0.0,
+        "p01": 0.000283,
+        "q25": 0.007193,
+        "median": 0.015176,
+        "mean": 1.025705,
+        "std": 5.381835,
+        "q75": 0.026331,
+        "p99": 21.995666,
+        "max": 78.456904,
+        "neg_count": 0,
+        "neg_pct": 0.0,
+        "eq_neg1_count": 0,
+        "eq_neg1_pct": 0.0
+      },
+      "intended_balcon_amount": {
+        "non_null": 1000000,
+        "nulls": 0,
+        "nunique": 994971,
+        "min": -15.530555,
+        "p01": -1.831266,
+        "q25": -1.181488,
+        "median": -0.830507,
+        "mean": 8.661499,
+        "std": 20.236155,
+        "q75": 4.984176,
+        "p99": 100.826524,
+        "max": 112.956928,
+        "neg_count": 742523,
+        "neg_pct": 74.2523,
+        "eq_neg1_count": 0,
+        "eq_neg1_pct": 0.0
+      },
+      "zip_count_4w": {
+        "non_null": 1000000,
+        "nulls": 0,
+        "nunique": 6306,
+        "min": 1.0,
+        "p01": 248.0,
+        "q25": 894.0,
+        "median": 1263.0,
+        "mean": 1572.692049,
+        "std": 1005.374565,
+        "q75": 1944.0,
+        "p99": 4970.0,
+        "max": 6700.0,
+        "neg_count": 0,
+        "neg_pct": 0.0,
+        "eq_neg1_count": 0,
+        "eq_neg1_pct": 0.0
+      },
+      "velocity_6h": {
+        "non_null": 1000000,
+        "nulls": 0,
+        "nunique": 998687,
+        "min": -170.603072,
+        "p01": 695.59375,
+        "q25": 3436.365848,
+        "median": 5319.769349,
+        "mean": 5665.296605,
+        "std": 3009.380665,
+        "q75": 7680.717827,
+        "p99": 13932.187847,
+        "max": 16715.565404,
+        "neg_count": 44,
+        "neg_pct": 0.0044,
+        "eq_neg1_count": 0,
+        "eq_neg1_pct": 0.0
+      },
+      "velocity_24h": {
+        "non_null": 1000000,
+        "nulls": 0,
+        "nunique": 998940,
+        "min": 1300.307314,
+        "p01": 2021.40771,
+        "q25": 3593.179135,
+        "median": 4749.921161,
+        "mean": 4769.781965,
+        "std": 1479.212612,
+        "q75": 5752.574191,
+        "p99": 8597.047788,
+        "max": 9506.896596,
+        "neg_count": 0,
+        "neg_pct": 0.0,
+        "eq_neg1_count": 0,
+        "eq_neg1_pct": 0.0
+      },
+      "velocity_4w": {
+        "non_null": 1000000,
+        "nulls": 0,
+        "nunique": 998318,
+        "min": 2825.748405,
+        "p01": 3059.832982,
+        "q25": 4268.368423,
+        "median": 4913.436941,
+        "mean": 4856.324016,
+        "std": 919.843934,
+        "q75": 5488.083356,
+        "p99": 6779.328391,
+        "max": 6994.764201,
+        "neg_count": 0,
+        "neg_pct": 0.0,
+        "eq_neg1_count": 0,
+        "eq_neg1_pct": 0.0
+      },
+      "bank_branch_count_8w": {
+        "non_null": 1000000,
+        "nulls": 0,
+        "nunique": 2326,
+        "min": 0.0,
+        "p01": 0.0,
+        "q25": 1.0,
+        "median": 9.0,
+        "mean": 184.361849,
+        "std": 459.625329,
+        "q75": 25.0,
+        "p99": 1974.0,
+        "max": 2385.0,
+        "neg_count": 0,
+        "neg_pct": 0.0,
+        "eq_neg1_count": 0,
+        "eq_neg1_pct": 0.0
+      },
+      "date_of_birth_distinct_emails_4w": {
+        "non_null": 1000000,
+        "nulls": 0,
+        "nunique": 40,
+        "min": 0.0,
+        "p01": 1.0,
+        "q25": 6.0,
+        "median": 9.0,
+        "mean": 9.503544,
+        "std": 5.033792,
+        "q75": 13.0,
+        "p99": 23.0,
+        "max": 39.0,
+        "neg_count": 0,
+        "neg_pct": 0.0,
+        "eq_neg1_count": 0,
+        "eq_neg1_pct": 0.0
+      },
+      "credit_risk_score": {
+        "non_null": 1000000,
+        "nulls": 0,
+        "nunique": 551,
+        "min": -170.0,
+        "p01": -14.0,
+        "q25": 83.0,
+        "median": 122.0,
+        "mean": 130.989595,
+        "std": 69.681812,
+        "q75": 178.0,
+        "p99": 305.0,
+        "max": 389.0,
+        "neg_count": 14445,
+        "neg_pct": 1.4445,
+        "eq_neg1_count": 488,
+        "eq_neg1_pct": 0.0488
+      },
+      "email_is_free": {
+        "non_null": 1000000,
+        "nulls": 0,
+        "nunique": 2,
+        "min": 0.0,
+        "p01": 0.0,
+        "q25": 0.0,
+        "median": 1.0,
+        "mean": 0.529886,
+        "std": 0.499106,
+        "q75": 1.0,
+        "p99": 1.0,
+        "max": 1.0,
+        "neg_count": 0,
+        "neg_pct": 0.0,
+        "eq_neg1_count": 0,
+        "eq_neg1_pct": 0.0
+      },
+      "phone_home_valid": {
+        "non_null": 1000000,
+        "nulls": 0,
+        "nunique": 2,
+        "min": 0.0,
+        "p01": 0.0,
+        "q25": 0.0,
+        "median": 0.0,
+        "mean": 0.417077,
+        "std": 0.493076,
+        "q75": 1.0,
+        "p99": 1.0,
+        "max": 1.0,
+        "neg_count": 0,
+        "neg_pct": 0.0,
+        "eq_neg1_count": 0,
+        "eq_neg1_pct": 0.0
+      },
+      "phone_mobile_valid": {
+        "non_null": 1000000,
+        "nulls": 0,
+        "nunique": 2,
+        "min": 0.0,
+        "p01": 0.0,
+        "q25": 1.0,
+        "median": 1.0,
+        "mean": 0.889676,
+        "std": 0.313293,
+        "q75": 1.0,
+        "p99": 1.0,
+        "max": 1.0,
+        "neg_count": 0,
+        "neg_pct": 0.0,
+        "eq_neg1_count": 0,
+        "eq_neg1_pct": 0.0
+      },
+      "bank_months_count": {
+        "non_null": 1000000,
+        "nulls": 0,
+        "nunique": 33,
+        "min": -1.0,
+        "p01": -1.0,
+        "q25": -1.0,
+        "median": 5.0,
+        "mean": 10.839303,
+        "std": 12.116875,
+        "q75": 25.0,
+        "p99": 31.0,
+        "max": 32.0,
+        "neg_count": 253635,
+        "neg_pct": 25.3635,
+        "eq_neg1_count": 253635,
+        "eq_neg1_pct": 25.3635
+      },
+      "has_other_cards": {
+        "non_null": 1000000,
+        "nulls": 0,
+        "nunique": 2,
+        "min": 0.0,
+        "p01": 0.0,
+        "q25": 0.0,
+        "median": 0.0,
+        "mean": 0.222988,
+        "std": 0.416251,
+        "q75": 0.0,
+        "p99": 1.0,
+        "max": 1.0,
+        "neg_count": 0,
+        "neg_pct": 0.0,
+        "eq_neg1_count": 0,
+        "eq_neg1_pct": 0.0
+      },
+      "proposed_credit_limit": {
+        "non_null": 1000000,
+        "nulls": 0,
+        "nunique": 12,
+        "min": 190.0,
+        "p01": 200.0,
+        "q25": 200.0,
+        "median": 200.0,
+        "mean": 515.85101,
+        "std": 487.559902,
+        "q75": 500.0,
+        "p99": 1500.0,
+        "max": 2100.0,
+        "neg_count": 0,
+        "neg_pct": 0.0,
+        "eq_neg1_count": 0,
+        "eq_neg1_pct": 0.0
+      },
+      "foreign_request": {
+        "non_null": 1000000,
+        "nulls": 0,
+        "nunique": 2,
+        "min": 0.0,
+        "p01": 0.0,
+        "q25": 0.0,
+        "median": 0.0,
+        "mean": 0.025242,
+        "std": 0.156859,
+        "q75": 0.0,
+        "p99": 1.0,
+        "max": 1.0,
+        "neg_count": 0,
+        "neg_pct": 0.0,
+        "eq_neg1_count": 0,
+        "eq_neg1_pct": 0.0
+      },
+      "session_length_in_minutes": {
+        "non_null": 1000000,
+        "nulls": 0,
+        "nunique": 994887,
+        "min": -1.0,
+        "p01": 0.651256,
+        "q25": 3.103053,
+        "median": 5.114321,
+        "mean": 7.54494,
+        "std": 8.033106,
+        "q75": 8.866131,
+        "p99": 44.552828,
+        "max": 85.899143,
+        "neg_count": 2015,
+        "neg_pct": 0.2015,
+        "eq_neg1_count": 2015,
+        "eq_neg1_pct": 0.2015
+      },
+      "keep_alive_session": {
+        "non_null": 1000000,
+        "nulls": 0,
+        "nunique": 2,
+        "min": 0.0,
+        "p01": 0.0,
+        "q25": 0.0,
+        "median": 1.0,
+        "mean": 0.576947,
+        "std": 0.494044,
+        "q75": 1.0,
+        "p99": 1.0,
+        "max": 1.0,
+        "neg_count": 0,
+        "neg_pct": 0.0,
+        "eq_neg1_count": 0,
+        "eq_neg1_pct": 0.0
+      },
+      "device_distinct_emails_8w": {
+        "non_null": 1000000,
+        "nulls": 0,
+        "nunique": 4,
+        "min": -1.0,
+        "p01": 1.0,
+        "q25": 1.0,
+        "median": 1.0,
+        "mean": 1.018312,
+        "std": 0.180761,
+        "q75": 1.0,
+        "p99": 2.0,
+        "max": 2.0,
+        "neg_count": 359,
+        "neg_pct": 0.0359,
+        "eq_neg1_count": 359,
+        "eq_neg1_pct": 0.0359
+      },
+      "device_fraud_count": {
+        "non_null": 1000000,
+        "nulls": 0,
+        "nunique": 1,
+        "min": 0.0,
+        "p01": 0.0,
+        "q25": 0.0,
+        "median": 0.0,
+        "mean": 0.0,
+        "std": 0.0,
+        "q75": 0.0,
+        "p99": 0.0,
+        "max": 0.0,
+        "neg_count": 0,
+        "neg_pct": 0.0,
+        "eq_neg1_count": 0,
+        "eq_neg1_pct": 0.0
+      },
+      "month": {
+        "non_null": 1000000,
+        "nulls": 0,
+        "nunique": 8,
+        "min": 0.0,
+        "p01": 0.0,
+        "q25": 1.0,
+        "median": 3.0,
+        "mean": 3.288674,
+        "std": 2.209994,
+        "q75": 5.0,
+        "p99": 7.0,
+        "max": 7.0,
+        "neg_count": 0,
+        "neg_pct": 0.0,
+        "eq_neg1_count": 0,
+        "eq_neg1_pct": 0.0
+      }
+    },
+    "categorical_stats": {
+      "payment_type": {
+        "nunique": 5,
+        "nulls": 0,
+        "top_values": {
+          "AB": 370554,
+          "AA": 258249,
+          "AC": 252071,
+          "AD": 118837,
+          "AE": 289
+        },
+        "fraud_breakdown": [
+          {
+            "payment_type": "AB",
+            "applications": 370554,
+            "frauds": 4169,
+            "fraud_rate_pct": 1.1251
+          },
+          {
+            "payment_type": "AA",
+            "applications": 258249,
+            "frauds": 1364,
+            "fraud_rate_pct": 0.5282
+          },
+          {
+            "payment_type": "AC",
+            "applications": 252071,
+            "frauds": 4209,
+            "fraud_rate_pct": 1.6698
+          },
+          {
+            "payment_type": "AD",
+            "applications": 118837,
+            "frauds": 1286,
+            "fraud_rate_pct": 1.0822
+          },
+          {
+            "payment_type": "AE",
+            "applications": 289,
+            "frauds": 1,
+            "fraud_rate_pct": 0.346
+          }
+        ]
+      },
+      "employment_status": {
+        "nunique": 7,
+        "nulls": 0,
+        "top_values": {
+          "CA": 730252,
+          "CB": 138288,
+          "CF": 44034,
+          "CC": 37758,
+          "CD": 26522,
+          "CE": 22693,
+          "CG": 453
+        },
+        "fraud_breakdown": [
+          {
+            "employment_status": "CA",
+            "applications": 730252,
+            "frauds": 8899,
+            "fraud_rate_pct": 1.2186
+          },
+          {
+            "employment_status": "CB",
+            "applications": 138288,
+            "frauds": 953,
+            "fraud_rate_pct": 0.6891
+          },
+          {
+            "employment_status": "CF",
+            "applications": 44034,
+            "frauds": 85,
+            "fraud_rate_pct": 0.193
+          },
+          {
+            "employment_status": "CC",
+            "applications": 37758,
+            "frauds": 932,
+            "fraud_rate_pct": 2.4684
+          },
+          {
+            "employment_status": "CD",
+            "applications": 26522,
+            "frauds": 100,
+            "fraud_rate_pct": 0.377
+          },
+          {
+            "employment_status": "CE",
+            "applications": 22693,
+            "frauds": 53,
+            "fraud_rate_pct": 0.2336
+          },
+          {
+            "employment_status": "CG",
+            "applications": 453,
+            "frauds": 7,
+            "fraud_rate_pct": 1.5453
+          }
+        ]
+      },
+      "housing_status": {
+        "nunique": 7,
+        "nulls": 0,
+        "top_values": {
+          "BC": 372143,
+          "BB": 260965,
+          "BA": 169675,
+          "BE": 169135,
+          "BD": 26161,
+          "BF": 1669,
+          "BG": 252
+        },
+        "fraud_breakdown": [
+          {
+            "housing_status": "BC",
+            "applications": 372143,
+            "frauds": 2288,
+            "fraud_rate_pct": 0.6148
+          },
+          {
+            "housing_status": "BB",
+            "applications": 260965,
+            "frauds": 1568,
+            "fraud_rate_pct": 0.6008
+          },
+          {
+            "housing_status": "BA",
+            "applications": 169675,
+            "frauds": 6357,
+            "fraud_rate_pct": 3.7466
+          },
+          {
+            "housing_status": "BE",
+            "applications": 169135,
+            "frauds": 582,
+            "fraud_rate_pct": 0.3441
+          },
+          {
+            "housing_status": "BD",
+            "applications": 26161,
+            "frauds": 226,
+            "fraud_rate_pct": 0.8639
+          },
+          {
+            "housing_status": "BF",
+            "applications": 1669,
+            "frauds": 7,
+            "fraud_rate_pct": 0.4194
+          },
+          {
+            "housing_status": "BG",
+            "applications": 252,
+            "frauds": 1,
+            "fraud_rate_pct": 0.3968
+          }
+        ]
+      },
+      "source": {
+        "nunique": 2,
+        "nulls": 0,
+        "top_values": {
+          "INTERNET": 992952,
+          "TELEAPP": 7048
+        },
+        "fraud_breakdown": [
+          {
+            "source": "INTERNET",
+            "applications": 992952,
+            "frauds": 10917,
+            "fraud_rate_pct": 1.0994
+          },
+          {
+            "source": "TELEAPP",
+            "applications": 7048,
+            "frauds": 112,
+            "fraud_rate_pct": 1.5891
+          }
+        ]
+      },
+      "device_os": {
+        "nunique": 5,
+        "nulls": 0,
+        "top_values": {
+          "other": 342728,
+          "linux": 332712,
+          "windows": 263506,
+          "macintosh": 53826,
+          "x11": 7228
+        },
+        "fraud_breakdown": [
+          {
+            "device_os": "other",
+            "applications": 342728,
+            "frauds": 1974,
+            "fraud_rate_pct": 0.576
+          },
+          {
+            "device_os": "linux",
+            "applications": 332712,
+            "frauds": 1715,
+            "fraud_rate_pct": 0.5155
+          },
+          {
+            "device_os": "windows",
+            "applications": 263506,
+            "frauds": 6507,
+            "fraud_rate_pct": 2.4694
+          },
+          {
+            "device_os": "macintosh",
+            "applications": 53826,
+            "frauds": 752,
+            "fraud_rate_pct": 1.3971
+          },
+          {
+            "device_os": "x11",
+            "applications": 7228,
+            "frauds": 81,
+            "fraud_rate_pct": 1.1206
+          }
+        ]
+      }
+    },
+    "sentinel_and_validity": {
+      "prev_address_months_count_eq_neg1": 712920,
+      "current_address_months_count_eq_neg1": 4254,
+      "bank_months_count_eq_neg1": 253635,
+      "intended_balcon_amount_lt_0": 742523,
+      "session_length_in_minutes_lt_0": 2015,
+      "device_distinct_emails_8w_eq_neg1": 359,
+      "velocity_6h_lt_0": 44,
+      "credit_risk_score_lt_0": 14445,
+      "days_since_request_lt_0": 0,
+      "customer_age_values": [
+        10,
+        20,
+        30,
+        40,
+        50,
+        60,
+        70,
+        80,
+        90
+      ],
+      "income_values": [
+        0.1,
+        0.2,
+        0.3,
+        0.4,
+        0.5,
+        0.6,
+        0.7,
+        0.8,
+        0.9
+      ],
+      "proposed_credit_limit_values": [
+        190.0,
+        200.0,
+        210.0,
+        490.0,
+        500.0,
+        510.0,
+        990.0,
+        1000.0,
+        1500.0,
+        1900.0,
+        2000.0,
+        2100.0
+      ],
+      "device_fraud_count_values": [
+        0
+      ]
+    },
+    "outliers_iqr": {
+      "fraud_bool": {
+        "iqr": 0.0,
+        "lower_fence": 0.0,
+        "upper_fence": 0.0,
+        "outlier_count": 0,
+        "outlier_pct": 0.0
+      },
+      "income": {
+        "iqr": 0.5,
+        "lower_fence": -0.45,
+        "upper_fence": 1.55,
+        "outlier_count": 0,
+        "outlier_pct": 0.0
+      },
+      "name_email_similarity": {
+        "iqr": 0.530351,
+        "lower_fence": -0.57031,
+        "upper_fence": 1.551094,
+        "outlier_count": 0,
+        "outlier_pct": 0.0
+      },
+      "prev_address_months_count": {
+        "iqr": 13.0,
+        "lower_fence": -20.5,
+        "upper_fence": 31.5,
+        "outlier_count": 157320,
+        "outlier_pct": 15.732
+      },
+      "current_address_months_count": {
+        "iqr": 111.0,
+        "lower_fence": -147.5,
+        "upper_fence": 296.5,
+        "outlier_count": 41001,
+        "outlier_pct": 4.1001
+      },
+      "customer_age": {
+        "iqr": 20.0,
+        "lower_fence": -10.0,
+        "upper_fence": 70.0,
+        "outlier_count": 1373,
+        "outlier_pct": 0.1373
+      },
+      "days_since_request": {
+        "iqr": 0.019137,
+        "lower_fence": -0.021513,
+        "upper_fence": 0.055037,
+        "outlier_count": 94834,
+        "outlier_pct": 9.4834
+      },
+      "intended_balcon_amount": {
+        "iqr": 6.165664,
+        "lower_fence": -10.429984,
+        "upper_fence": 14.232671,
+        "outlier_count": 222702,
+        "outlier_pct": 22.2702
+      },
+      "zip_count_4w": {
+        "iqr": 1050.0,
+        "lower_fence": -681.0,
+        "upper_fence": 3519.0,
+        "outlier_count": 59871,
+        "outlier_pct": 5.9871
+      },
+      "velocity_6h": {
+        "iqr": 4244.351979,
+        "lower_fence": -2930.162121,
+        "upper_fence": 14047.245797,
+        "outlier_count": 9005,
+        "outlier_pct": 0.9005
+      },
+      "velocity_24h": {
+        "iqr": 2159.395056,
+        "lower_fence": 354.08655,
+        "upper_fence": 8991.666775,
+        "outlier_count": 2917,
+        "outlier_pct": 0.2917
+      },
+      "velocity_4w": {
+        "iqr": 1219.714934,
+        "lower_fence": 2438.796022,
+        "upper_fence": 7317.655757,
+        "outlier_count": 0,
+        "outlier_pct": 0.0
+      },
+      "bank_branch_count_8w": {
+        "iqr": 24.0,
+        "lower_fence": -35.0,
+        "upper_fence": 61.0,
+        "outlier_count": 175243,
+        "outlier_pct": 17.5243
+      },
+      "date_of_birth_distinct_emails_4w": {
+        "iqr": 7.0,
+        "lower_fence": -4.5,
+        "upper_fence": 23.5,
+        "outlier_count": 9734,
+        "outlier_pct": 0.9734
+      },
+      "credit_risk_score": {
+        "iqr": 95.0,
+        "lower_fence": -59.5,
+        "upper_fence": 320.5,
+        "outlier_count": 8729,
+        "outlier_pct": 0.8729
+      },
+      "email_is_free": {
+        "iqr": 1.0,
+        "lower_fence": -1.5,
+        "upper_fence": 2.5,
+        "outlier_count": 0,
+        "outlier_pct": 0.0
+      },
+      "phone_home_valid": {
+        "iqr": 1.0,
+        "lower_fence": -1.5,
+        "upper_fence": 2.5,
+        "outlier_count": 0,
+        "outlier_pct": 0.0
+      },
+      "phone_mobile_valid": {
+        "iqr": 0.0,
+        "lower_fence": 1.0,
+        "upper_fence": 1.0,
+        "outlier_count": 0,
+        "outlier_pct": 0.0
+      },
+      "bank_months_count": {
+        "iqr": 26.0,
+        "lower_fence": -40.0,
+        "upper_fence": 64.0,
+        "outlier_count": 0,
+        "outlier_pct": 0.0
+      },
+      "has_other_cards": {
+        "iqr": 0.0,
+        "lower_fence": 0.0,
+        "upper_fence": 0.0,
+        "outlier_count": 0,
+        "outlier_pct": 0.0
+      },
+      "proposed_credit_limit": {
+        "iqr": 300.0,
+        "lower_fence": -250.0,
+        "upper_fence": 950.0,
+        "outlier_count": 241742,
+        "outlier_pct": 24.1742
+      },
+      "foreign_request": {
+        "iqr": 0.0,
+        "lower_fence": 0.0,
+        "upper_fence": 0.0,
+        "outlier_count": 0,
+        "outlier_pct": 0.0
+      },
+      "session_length_in_minutes": {
+        "iqr": 5.763078,
+        "lower_fence": -5.541564,
+        "upper_fence": 17.510748,
+        "outlier_count": 78789,
+        "outlier_pct": 7.8789
+      },
+      "keep_alive_session": {
+        "iqr": 1.0,
+        "lower_fence": -1.5,
+        "upper_fence": 2.5,
+        "outlier_count": 0,
+        "outlier_pct": 0.0
+      },
+      "device_distinct_emails_8w": {
+        "iqr": 0.0,
+        "lower_fence": 1.0,
+        "upper_fence": 1.0,
+        "outlier_count": 0,
+        "outlier_pct": 0.0
+      },
+      "device_fraud_count": {
+        "iqr": 0.0,
+        "lower_fence": 0.0,
+        "upper_fence": 0.0,
+        "outlier_count": 0,
+        "outlier_pct": 0.0
+      },
+      "month": {
+        "iqr": 4.0,
+        "lower_fence": -5.0,
+        "upper_fence": 11.0,
+        "outlier_count": 0,
+        "outlier_pct": 0.0
+      }
+    }
+  }
+}

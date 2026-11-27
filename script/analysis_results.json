@@ -1,0 +1,1833 @@
+{
+  "kpis": {
+    "total_applications": 1000000,
+    "total_frauds": 11029,
+    "total_non_frauds": 988971,
+    "fraud_rate_pct": 1.1029,
+    "total_proposed_credit_exposure": 515851010.0,
+    "fraud_credit_exposure": 9198040.0,
+    "fraud_exposure_share_pct": 1.7831,
+    "avg_proposed_limit_all": 515.85,
+    "avg_proposed_limit_fraud": 833.99,
+    "avg_proposed_limit_non_fraud": 512.3,
+    "avg_credit_risk_all": 130.99,
+    "avg_credit_risk_fraud": 177.59,
+    "avg_credit_risk_non_fraud": 130.47,
+    "avg_customer_age_fraud": 40.86,
+    "avg_customer_age_non_fraud": 33.61
+  },
+  "temporal_monthly": [
+    {
+      "month": "0",
+      "applications": 132440,
+      "frauds": 1500,
+      "avg_credit_risk": 117.27,
+      "avg_credit_limit": 591.47,
+      "total_credit_exposure": 78334510.0,
+      "fraud_credit_exposure": 1276810.0,
+      "app_share_pct": 13.24,
+      "fraud_share_pct": 13.6,
+      "fraud_rate_pct": 1.1326,
+      "lift_vs_baseline": 1.03
+    },
+    {
+      "month": "1",
+      "applications": 127620,
+      "frauds": 1198,
+      "avg_credit_risk": 109.01,
+      "avg_credit_limit": 522.97,
+      "total_credit_exposure": 66741080.0,
+      "fraud_credit_exposure": 913530.0,
+      "app_share_pct": 12.76,
+      "fraud_share_pct": 10.86,
+      "fraud_rate_pct": 0.9387,
+      "lift_vs_baseline": 0.85
+    },
+    {
+      "month": "2",
+      "applications": 136979,
+      "frauds": 1198,
+      "avg_credit_risk": 111.47,
+      "avg_credit_limit": 451.5,
+      "total_credit_exposure": 61846300.0,
+      "fraud_credit_exposure": 928270.0,
+      "app_share_pct": 13.7,
+      "fraud_share_pct": 10.86,
+      "fraud_rate_pct": 0.8746,
+      "lift_vs_baseline": 0.79
+    },
+    {
+      "month": "3",
+      "applications": 150936,
+      "frauds": 1392,
+      "avg_credit_risk": 145.85,
+      "avg_credit_limit": 589.5,
+      "total_credit_exposure": 88976670.0,
+      "fraud_credit_exposure": 1380580.0,
+      "app_share_pct": 15.09,
+      "fraud_share_pct": 12.62,
+      "fraud_rate_pct": 0.9222,
+      "lift_vs_baseline": 0.84
+    },
+    {
+      "month": "4",
+      "applications": 127691,
+      "frauds": 1452,
+      "avg_credit_risk": 136.97,
+      "avg_credit_limit": 507.62,
+      "total_credit_exposure": 64818280.0,
+      "fraud_credit_exposure": 1291950.0,
+      "app_share_pct": 12.77,
+      "fraud_share_pct": 13.17,
+      "fraud_rate_pct": 1.1371,
+      "lift_vs_baseline": 1.03
+    },
+    {
+      "month": "5",
+      "applications": 119323,
+      "frauds": 1411,
+      "avg_credit_risk": 142.28,
+      "avg_credit_limit": 478.77,
+      "total_credit_exposure": 57128770.0,
+      "fraud_credit_exposure": 1089930.0,
+      "app_share_pct": 11.93,
+      "fraud_share_pct": 12.79,
+      "fraud_rate_pct": 1.1825,
+      "lift_vs_baseline": 1.07
+    },
+    {
+      "month": "6",
+      "applications": 108168,
+      "frauds": 1450,
+      "avg_credit_risk": 148.21,
+      "avg_credit_limit": 489.14,
+      "total_credit_exposure": 52909660.0,
+      "fraud_credit_exposure": 1154130.0,
+      "app_share_pct": 10.82,
+      "fraud_share_pct": 13.15,
+      "fraud_rate_pct": 1.3405,
+      "lift_vs_baseline": 1.22
+    },
+    {
+      "month": "7",
+      "applications": 96843,
+      "frauds": 1428,
+      "avg_credit_risk": 142.11,
+      "avg_credit_limit": 465.66,
+      "total_credit_exposure": 45095740.0,
+      "fraud_credit_exposure": 1162840.0,
+      "app_share_pct": 9.68,
+      "fraud_share_pct": 12.95,
+      "fraud_rate_pct": 1.4746,
+      "lift_vs_baseline": 1.34
+    }
+  ],
+  "segments": {
+    "housing_status": [
+      {
+        "housing_status": "BA",
+        "applications": 169675,
+        "frauds": 6357,
+        "avg_credit_risk": 176.93,
+        "avg_credit_limit": 824.98,
+        "total_credit_exposure": 139978160.0,
+        "fraud_credit_exposure": 6375740.0,
+        "app_share_pct": 16.97,
+        "fraud_share_pct": 57.64,
+        "fraud_rate_pct": 3.7466,
+        "lift_vs_baseline": 3.4
+      },
+      {
+        "housing_status": "BD",
+        "applications": 26161,
+        "frauds": 226,
+        "avg_credit_risk": 137.17,
+        "avg_credit_limit": 536.11,
+        "total_credit_exposure": 14025120.0,
+        "fraud_credit_exposure": 140980.0,
+        "app_share_pct": 2.62,
+        "fraud_share_pct": 2.05,
+        "fraud_rate_pct": 0.8639,
+        "lift_vs_baseline": 0.78
+      },
+      {
+        "housing_status": "BC",
+        "applications": 372143,
+        "frauds": 2288,
+        "avg_credit_risk": 125.76,
+        "avg_credit_limit": 464.17,
+        "total_credit_exposure": 172738410.0,
+        "fraud_credit_exposure": 1389120.0,
+        "app_share_pct": 37.21,
+        "fraud_share_pct": 20.75,
+        "fraud_rate_pct": 0.6148,
+        "lift_vs_baseline": 0.56
+      },
+      {
+        "housing_status": "BB",
+        "applications": 260965,
+        "frauds": 1568,
+        "avg_credit_risk": 120.14,
+        "avg_credit_limit": 445.06,
+        "total_credit_exposure": 116144690.0,
+        "fraud_credit_exposure": 1017660.0,
+        "app_share_pct": 26.1,
+        "fraud_share_pct": 14.22,
+        "fraud_rate_pct": 0.6008,
+        "lift_vs_baseline": 0.54
+      },
+      {
+        "housing_status": "BF",
+        "applications": 1669,
+        "frauds": 7,
+        "avg_credit_risk": 119.39,
+        "avg_credit_limit": 453.12,
+        "total_credit_exposure": 756260.0,
+        "fraud_credit_exposure": 2300.0,
+        "app_share_pct": 0.17,
+        "fraud_share_pct": 0.06,
+        "fraud_rate_pct": 0.4194,
+        "lift_vs_baseline": 0.38
+      },
+      {
+        "housing_status": "BG",
+        "applications": 252,
+        "frauds": 1,
+        "avg_credit_risk": 125.55,
+        "avg_credit_limit": 524.64,
+        "total_credit_exposure": 132210.0,
+        "fraud_credit_exposure": 1500.0,
+        "app_share_pct": 0.03,
+        "fraud_share_pct": 0.01,
+        "fraud_rate_pct": 0.3968,
+        "lift_vs_baseline": 0.36
+      },
+      {
+        "housing_status": "BE",
+        "applications": 169135,
+        "frauds": 582,
+        "avg_credit_risk": 112.32,
+        "avg_credit_limit": 426.15,
+        "total_credit_exposure": 72076160.0,
+        "fraud_credit_exposure": 270740.0,
+        "app_share_pct": 16.91,
+        "fraud_share_pct": 5.28,
+        "fraud_rate_pct": 0.3441,
+        "lift_vs_baseline": 0.31
+      }
+    ],
+    "device_os": [
+      {
+        "device_os": "windows",
+        "applications": 263506,
+        "frauds": 6507,
+        "avg_credit_risk": 143.48,
+        "avg_credit_limit": 596.63,
+        "total_credit_exposure": 157214700.0,
+        "fraud_credit_exposure": 5968410.0,
+        "app_share_pct": 26.35,
+        "fraud_share_pct": 59.0,
+        "fraud_rate_pct": 2.4694,
+        "lift_vs_baseline": 2.24
+      },
+      {
+        "device_os": "macintosh",
+        "applications": 53826,
+        "frauds": 752,
+        "avg_credit_risk": 136.51,
+        "avg_credit_limit": 538.7,
+        "total_credit_exposure": 28996200.0,
+        "fraud_credit_exposure": 608720.0,
+        "app_share_pct": 5.38,
+        "fraud_share_pct": 6.82,
+        "fraud_rate_pct": 1.3971,
+        "lift_vs_baseline": 1.27
+      },
+      {
+        "device_os": "x11",
+        "applications": 7228,
+        "frauds": 81,
+        "avg_credit_risk": 131.63,
+        "avg_credit_limit": 537.3,
+        "total_credit_exposure": 3883580.0,
+        "fraud_credit_exposure": 59010.0,
+        "app_share_pct": 0.72,
+        "fraud_share_pct": 0.73,
+        "fraud_rate_pct": 1.1206,
+        "lift_vs_baseline": 1.02
+      },
+      {
+        "device_os": "other",
+        "applications": 342728,
+        "frauds": 1974,
+        "avg_credit_risk": 129.72,
+        "avg_credit_limit": 492.4,
+        "total_credit_exposure": 168758520.0,
+        "fraud_credit_exposure": 1345170.0,
+        "app_share_pct": 34.27,
+        "fraud_share_pct": 17.9,
+        "fraud_rate_pct": 0.576,
+        "lift_vs_baseline": 0.52
+      },
+      {
+        "device_os": "linux",
+        "applications": 332712,
+        "frauds": 1715,
+        "avg_credit_risk": 121.5,
+        "avg_credit_limit": 471.87,
+        "total_credit_exposure": 156998010.0,
+        "fraud_credit_exposure": 1216730.0,
+        "app_share_pct": 33.27,
+        "fraud_share_pct": 15.55,
+        "fraud_rate_pct": 0.5155,
+        "lift_vs_baseline": 0.47
+      }
+    ],
+    "employment_status": [
+      {
+        "employment_status": "CC",
+        "applications": 37758,
+        "frauds": 932,
+        "avg_credit_risk": 131.87,
+        "avg_credit_limit": 507.62,
+        "total_credit_exposure": 19166610.0,
+        "fraud_credit_exposure": 713940.0,
+        "app_share_pct": 3.78,
+        "fraud_share_pct": 8.45,
+        "fraud_rate_pct": 2.4684,
+        "lift_vs_baseline": 2.24
+      },
+      {
+        "employment_status": "CG",
+        "applications": 453,
+        "frauds": 7,
+        "avg_credit_risk": 132.14,
+        "avg_credit_limit": 562.54,
+        "total_credit_exposure": 254830.0,
+        "fraud_credit_exposure": 5910.0,
+        "app_share_pct": 0.05,
+        "fraud_share_pct": 0.06,
+        "fraud_rate_pct": 1.5453,
+        "lift_vs_baseline": 1.4
+      },
+      {
+        "employment_status": "CA",
+        "applications": 730252,
+        "frauds": 8899,
+        "avg_credit_risk": 135.79,
+        "avg_credit_limit": 539.11,
+        "total_credit_exposure": 393688330.0,
+        "fraud_credit_exposure": 7688190.0,
+        "app_share_pct": 73.03,
+        "fraud_share_pct": 80.69,
+        "fraud_rate_pct": 1.2186,
+        "lift_vs_baseline": 1.1
+      },
+      {
+        "employment_status": "CB",
+        "applications": 138288,
+        "frauds": 953,
+        "avg_credit_risk": 123.4,
+        "avg_credit_limit": 502.36,
+        "total_credit_exposure": 69469820.0,
+        "fraud_credit_exposure": 676110.0,
+        "app_share_pct": 13.83,
+        "fraud_share_pct": 8.64,
+        "fraud_rate_pct": 0.6891,
+        "lift_vs_baseline": 0.62
+      },
+      {
+        "employment_status": "CD",
+        "applications": 26522,
+        "frauds": 100,
+        "avg_credit_risk": 98.14,
+        "avg_credit_limit": 334.15,
+        "total_credit_exposure": 8862330.0,
+        "fraud_credit_exposure": 41590.0,
+        "app_share_pct": 2.65,
+        "fraud_share_pct": 0.91,
+        "fraud_rate_pct": 0.377,
+        "lift_vs_baseline": 0.34
+      },
+      {
+        "employment_status": "CE",
+        "applications": 22693,
+        "frauds": 53,
+        "avg_credit_risk": 106.82,
+        "avg_credit_limit": 364.27,
+        "total_credit_exposure": 8266390.0,
+        "fraud_credit_exposure": 22810.0,
+        "app_share_pct": 2.27,
+        "fraud_share_pct": 0.48,
+        "fraud_rate_pct": 0.2336,
+        "lift_vs_baseline": 0.21
+      },
+      {
+        "employment_status": "CF",
+        "applications": 44034,
+        "frauds": 85,
+        "avg_credit_risk": 106.72,
+        "avg_credit_limit": 366.6,
+        "total_credit_exposure": 16142700.0,
+        "fraud_credit_exposure": 49490.0,
+        "app_share_pct": 4.4,
+        "fraud_share_pct": 0.77,
+        "fraud_rate_pct": 0.193,
+        "lift_vs_baseline": 0.17
+      }
+    ],
+    "payment_type": [
+      {
+        "payment_type": "AC",
+        "applications": 252071,
+        "frauds": 4209,
+        "avg_credit_risk": 131.79,
+        "avg_credit_limit": 485.84,
+        "total_credit_exposure": 122466980.0,
+        "fraud_credit_exposure": 3528700.0,
+        "app_share_pct": 25.21,
+        "fraud_share_pct": 38.16,
+        "fraud_rate_pct": 1.6698,
+        "lift_vs_baseline": 1.51
+      },
+      {
+        "payment_type": "AB",
+        "applications": 370554,
+        "frauds": 4169,
+        "avg_credit_risk": 137.02,
+        "avg_credit_limit": 537.07,
+        "total_credit_exposure": 199011880.0,
+        "fraud_credit_exposure": 3642210.0,
+        "app_share_pct": 37.06,
+        "fraud_share_pct": 37.8,
+        "fraud_rate_pct": 1.1251,
+        "lift_vs_baseline": 1.02
+      },
+      {
+        "payment_type": "AD",
+        "applications": 118837,
+        "frauds": 1286,
+        "avg_credit_risk": 128.72,
+        "avg_credit_limit": 530.62,
+        "total_credit_exposure": 63056900.0,
+        "fraud_credit_exposure": 1085660.0,
+        "app_share_pct": 11.88,
+        "fraud_share_pct": 11.66,
+        "fraud_rate_pct": 1.0822,
+        "lift_vs_baseline": 0.98
+      },
+      {
+        "payment_type": "AA",
+        "applications": 258249,
+        "frauds": 1364,
+        "avg_credit_risk": 122.61,
+        "avg_credit_limit": 507.88,
+        "total_credit_exposure": 131158640.0,
+        "fraud_credit_exposure": 941270.0,
+        "app_share_pct": 25.82,
+        "fraud_share_pct": 12.37,
+        "fraud_rate_pct": 0.5282,
+        "lift_vs_baseline": 0.48
+      },
+      {
+        "payment_type": "AE",
+        "applications": 289,
+        "frauds": 1,
+        "avg_credit_risk": 125.89,
+        "avg_credit_limit": 541.9,
+        "total_credit_exposure": 156610.0,
+        "fraud_credit_exposure": 200.0,
+        "app_share_pct": 0.03,
+        "fraud_share_pct": 0.01,
+        "fraud_rate_pct": 0.346,
+        "lift_vs_baseline": 0.31
+      }
+    ],
+    "source": [
+      {
+        "source": "TELEAPP",
+        "applications": 7048,
+        "frauds": 112,
+        "avg_credit_risk": 121.43,
+        "avg_credit_limit": 467.05,
+        "total_credit_exposure": 3291760.0,
+        "fraud_credit_exposure": 82210.0,
+        "app_share_pct": 0.7,
+        "fraud_share_pct": 1.02,
+        "fraud_rate_pct": 1.5891,
+        "lift_vs_baseline": 1.44
+      },
+      {
+        "source": "INTERNET",
+        "applications": 992952,
+        "frauds": 10917,
+        "avg_credit_risk": 131.06,
+        "avg_credit_limit": 516.2,
+        "total_credit_exposure": 512559250.0,
+        "fraud_credit_exposure": 9115830.0,
+        "app_share_pct": 99.3,
+        "fraud_share_pct": 98.98,
+        "fraud_rate_pct": 1.0994,
+        "lift_vs_baseline": 1.0
+      }
+    ],
+    "age_group": [
+      {
+        "age_group": "<=20 Thn",
+        "applications": 266842,
+        "frauds": 1279,
+        "avg_credit_risk": 113.37,
+        "avg_credit_limit": 406.16,
+        "total_credit_exposure": 108379620.0,
+        "fraud_credit_exposure": 733140.0,
+        "app_share_pct": 26.68,
+        "fraud_share_pct": 11.6,
+        "fraud_rate_pct": 0.4793,
+        "lift_vs_baseline": 0.43
+      },
+      {
+        "age_group": "30 Thn",
+        "applications": 311433,
+        "frauds": 2589,
+        "avg_credit_risk": 129.39,
+        "avg_credit_limit": 509.9,
+        "total_credit_exposure": 158798990.0,
+        "fraud_credit_exposure": 2022610.0,
+        "app_share_pct": 31.14,
+        "fraud_share_pct": 23.47,
+        "fraud_rate_pct": 0.8313,
+        "lift_vs_baseline": 0.75
+      },
+      {
+        "age_group": "40 Thn",
+        "applications": 238712,
+        "frauds": 2876,
+        "avg_credit_risk": 139.85,
+        "avg_credit_limit": 559.0,
+        "total_credit_exposure": 133438960.0,
+        "fraud_credit_exposure": 2489420.0,
+        "app_share_pct": 23.87,
+        "fraud_share_pct": 26.08,
+        "fraud_rate_pct": 1.2048,
+        "lift_vs_baseline": 1.09
+      },
+      {
+        "age_group": "50 Thn",
+        "applications": 140353,
+        "frauds": 2805,
+        "avg_credit_risk": 149.96,
+        "avg_credit_limit": 645.25,
+        "total_credit_exposure": 90563450.0,
+        "fraud_credit_exposure": 2670710.0,
+        "app_share_pct": 14.04,
+        "fraud_share_pct": 25.43,
+        "fraud_rate_pct": 1.9985,
+        "lift_vs_baseline": 1.81
+      },
+      {
+        "age_group": ">=60 Thn",
+        "applications": 42660,
+        "frauds": 1480,
+        "avg_credit_risk": 140.96,
+        "avg_credit_limit": 578.29,
+        "total_credit_exposure": 24669990.0,
+        "fraud_credit_exposure": 1282160.0,
+        "app_share_pct": 4.27,
+        "fraud_share_pct": 13.42,
+        "fraud_rate_pct": 3.4693,
+        "lift_vs_baseline": 3.15
+      }
+    ],
+    "income_tier": [
+      {
+        "income_tier": "Rendah (0.1-0.3)",
+        "applications": 277627,
+        "frauds": 1685,
+        "avg_credit_risk": 116.06,
+        "avg_credit_limit": 451.68,
+        "total_credit_exposure": 125398080.0,
+        "fraud_credit_exposure": 1121220.0,
+        "app_share_pct": 27.76,
+        "fraud_share_pct": 15.28,
+        "fraud_rate_pct": 0.6069,
+        "lift_vs_baseline": 0.55
+      },
+      {
+        "income_tier": "Menengah (0.4-0.6)",
+        "applications": 137222,
+        "frauds": 1041,
+        "avg_credit_risk": 124.88,
+        "avg_credit_limit": 485.94,
+        "total_credit_exposure": 66682130.0,
+        "fraud_credit_exposure": 765060.0,
+        "app_share_pct": 13.72,
+        "fraud_share_pct": 9.44,
+        "fraud_rate_pct": 0.7586,
+        "lift_vs_baseline": 0.69
+      },
+      {
+        "income_tier": "Tinggi (0.7-0.9)",
+        "applications": 585151,
+        "frauds": 8303,
+        "avg_credit_risk": 139.51,
+        "avg_credit_limit": 553.31,
+        "total_credit_exposure": 323770800.0,
+        "fraud_credit_exposure": 7311760.0,
+        "app_share_pct": 58.52,
+        "fraud_share_pct": 75.28,
+        "fraud_rate_pct": 1.4189,
+        "lift_vs_baseline": 1.29
+      }
+    ],
+    "credit_risk_tier": [
+      {
+        "credit_risk_tier": "Negatif (<=0)",
+        "applications": 14969,
+        "frauds": 61,
+        "avg_credit_risk": -36.97,
+        "avg_credit_limit": 318.91,
+        "total_credit_exposure": 4773730.0,
+        "fraud_credit_exposure": 29400.0,
+        "app_share_pct": 1.5,
+        "fraud_share_pct": 0.55,
+        "fraud_rate_pct": 0.4075,
+        "lift_vs_baseline": 0.37
+      },
+      {
+        "credit_risk_tier": "Rendah (1-100)",
+        "applications": 340356,
+        "frauds": 2226,
+        "avg_credit_risk": 65.53,
+        "avg_credit_limit": 268.25,
+        "total_credit_exposure": 91300060.0,
+        "fraud_credit_exposure": 732550.0,
+        "app_share_pct": 34.04,
+        "fraud_share_pct": 20.18,
+        "fraud_rate_pct": 0.654,
+        "lift_vs_baseline": 0.59
+      },
+      {
+        "credit_risk_tier": "Sedang (101-180)",
+        "applications": 403943,
+        "frauds": 3328,
+        "avg_credit_risk": 135.37,
+        "avg_credit_limit": 418.26,
+        "total_credit_exposure": 168952160.0,
+        "fraud_credit_exposure": 1768300.0,
+        "app_share_pct": 40.39,
+        "fraud_share_pct": 30.17,
+        "fraud_rate_pct": 0.8239,
+        "lift_vs_baseline": 0.75
+      },
+      {
+        "credit_risk_tier": "Tinggi (181-250)",
+        "applications": 184363,
+        "frauds": 3007,
+        "avg_credit_risk": 209.84,
+        "avg_credit_limit": 976.44,
+        "total_credit_exposure": 180018660.0,
+        "fraud_credit_exposure": 3312520.0,
+        "app_share_pct": 18.44,
+        "fraud_share_pct": 27.26,
+        "fraud_rate_pct": 1.631,
+        "lift_vs_baseline": 1.48
+      },
+      {
+        "credit_risk_tier": "Sangat Tinggi (>250)",
+        "applications": 56369,
+        "frauds": 2407,
+        "avg_credit_risk": 281.55,
+        "avg_credit_limit": 1256.12,
+        "total_credit_exposure": 70806400.0,
+        "fraud_credit_exposure": 3355270.0,
+        "app_share_pct": 5.64,
+        "fraud_share_pct": 21.82,
+        "fraud_rate_pct": 4.2701,
+        "lift_vs_baseline": 3.87
+      }
+    ],
+    "credit_limit_tier": [
+      {
+        "credit_limit_tier": "Mikro (<=250)",
+        "applications": 614624,
+        "frauds": 4426,
+        "avg_credit_risk": 97.94,
+        "avg_credit_limit": 200.01,
+        "total_credit_exposure": 122929240.0,
+        "fraud_credit_exposure": 885200.0,
+        "app_share_pct": 61.46,
+        "fraud_share_pct": 40.13,
+        "fraud_rate_pct": 0.7201,
+        "lift_vs_baseline": 0.65
+      },
+      {
+        "credit_limit_tier": "Menengah (251-600)",
+        "applications": 143634,
+        "frauds": 1502,
+        "avg_credit_risk": 154.96,
+        "avg_credit_limit": 500.42,
+        "total_credit_exposure": 71877970.0,
+        "fraud_credit_exposure": 751200.0,
+        "app_share_pct": 14.36,
+        "fraud_share_pct": 13.62,
+        "fraud_rate_pct": 1.0457,
+        "lift_vs_baseline": 0.95
+      },
+      {
+        "credit_limit_tier": "Tinggi (601-1200)",
+        "applications": 89462,
+        "frauds": 1040,
+        "avg_credit_risk": 190.08,
+        "avg_credit_limit": 999.15,
+        "total_credit_exposure": 89386200.0,
+        "fraud_credit_exposure": 1038640.0,
+        "app_share_pct": 8.95,
+        "fraud_share_pct": 9.43,
+        "fraud_rate_pct": 1.1625,
+        "lift_vs_baseline": 1.05
+      },
+      {
+        "credit_limit_tier": "Ekspansi (>1200)",
+        "applications": 152280,
+        "frauds": 4061,
+        "avg_credit_risk": 207.05,
+        "avg_credit_limit": 1521.26,
+        "total_credit_exposure": 231657600.0,
+        "fraud_credit_exposure": 6523000.0,
+        "app_share_pct": 15.23,
+        "fraud_share_pct": 36.82,
+        "fraud_rate_pct": 2.6668,
+        "lift_vs_baseline": 2.42
+      }
+    ],
+    "velocity_6h_tier": [
+      {
+        "velocity_6h_tier": "Rendah (<=3.5K)",
+        "applications": 257501,
+        "frauds": 3484,
+        "avg_credit_risk": 144.26,
+        "avg_credit_limit": 548.38,
+        "total_credit_exposure": 141209310.0,
+        "fraud_credit_exposure": 3035360.0,
+        "app_share_pct": 25.75,
+        "fraud_share_pct": 31.59,
+        "fraud_rate_pct": 1.353,
+        "lift_vs_baseline": 1.23
+      },
+      {
+        "velocity_6h_tier": "Sedang (3.5K-5.5K)",
+        "applications": 264796,
+        "frauds": 2946,
+        "avg_credit_risk": 132.86,
+        "avg_credit_limit": 490.77,
+        "total_credit_exposure": 129953800.0,
+        "fraud_credit_exposure": 2439010.0,
+        "app_share_pct": 26.48,
+        "fraud_share_pct": 26.71,
+        "fraud_rate_pct": 1.1126,
+        "lift_vs_baseline": 1.01
+      },
+      {
+        "velocity_6h_tier": "Tinggi (5.5K-8K)",
+        "applications": 259431,
+        "frauds": 2702,
+        "avg_credit_risk": 126.63,
+        "avg_credit_limit": 505.73,
+        "total_credit_exposure": 131203080.0,
+        "fraud_credit_exposure": 2221040.0,
+        "app_share_pct": 25.94,
+        "fraud_share_pct": 24.5,
+        "fraud_rate_pct": 1.0415,
+        "lift_vs_baseline": 0.94
+      },
+      {
+        "velocity_6h_tier": "Ekstrem (>8K)",
+        "applications": 218228,
+        "frauds": 1897,
+        "avg_credit_risk": 118.24,
+        "avg_credit_limit": 519.84,
+        "total_credit_exposure": 113444730.0,
+        "fraud_credit_exposure": 1502630.0,
+        "app_share_pct": 21.82,
+        "fraud_share_pct": 17.2,
+        "fraud_rate_pct": 0.8693,
+        "lift_vs_baseline": 0.79
+      },
+      {
+        "velocity_6h_tier": "Tidak Diketahui",
+        "applications": 44,
+        "frauds": 0,
+        "avg_credit_risk": 190.05,
+        "avg_credit_limit": 911.14,
+        "total_credit_exposure": 40090.0,
+        "fraud_credit_exposure": 0.0,
+        "app_share_pct": 0.0,
+        "fraud_share_pct": 0.0,
+        "fraud_rate_pct": 0.0,
+        "lift_vs_baseline": 0.0
+      }
+    ],
+    "session_length_tier": [
+      {
+        "session_length_tier": "Sangat Singkat (<=3m)",
+        "applications": 237354,
+        "frauds": 2422,
+        "avg_credit_risk": 135.78,
+        "avg_credit_limit": 514.04,
+        "total_credit_exposure": 122009870.0,
+        "fraud_credit_exposure": 1966840.0,
+        "app_share_pct": 23.74,
+        "fraud_share_pct": 21.96,
+        "fraud_rate_pct": 1.0204,
+        "lift_vs_baseline": 0.93
+      },
+      {
+        "session_length_tier": "Normal (3-6m)",
+        "applications": 347661,
+        "frauds": 4063,
+        "avg_credit_risk": 130.84,
+        "avg_credit_limit": 521.97,
+        "total_credit_exposure": 181467380.0,
+        "fraud_credit_exposure": 3358890.0,
+        "app_share_pct": 34.77,
+        "fraud_share_pct": 36.84,
+        "fraud_rate_pct": 1.1687,
+        "lift_vs_baseline": 1.06
+      },
+      {
+        "session_length_tier": "Panjang (6-12m)",
+        "applications": 255134,
+        "frauds": 2761,
+        "avg_credit_risk": 129.4,
+        "avg_credit_limit": 509.97,
+        "total_credit_exposure": 130110280.0,
+        "fraud_credit_exposure": 2366800.0,
+        "app_share_pct": 25.51,
+        "fraud_share_pct": 25.03,
+        "fraud_rate_pct": 1.0822,
+        "lift_vs_baseline": 0.98
+      },
+      {
+        "session_length_tier": "Sangat Panjang (>12m)",
+        "applications": 157836,
+        "frauds": 1765,
+        "avg_credit_risk": 126.83,
+        "avg_credit_limit": 514.86,
+        "total_credit_exposure": 81262750.0,
+        "fraud_credit_exposure": 1488810.0,
+        "app_share_pct": 15.78,
+        "fraud_share_pct": 16.0,
+        "fraud_rate_pct": 1.1182,
+        "lift_vs_baseline": 1.01
+      },
+      {
+        "session_length_tier": "Tidak Diketahui",
+        "applications": 2015,
+        "frauds": 18,
+        "avg_credit_risk": 119.41,
+        "avg_credit_limit": 496.64,
+        "total_credit_exposure": 1000730.0,
+        "fraud_credit_exposure": 16700.0,
+        "app_share_pct": 0.2,
+        "fraud_share_pct": 0.16,
+        "fraud_rate_pct": 0.8933,
+        "lift_vs_baseline": 0.81
+      }
+    ],
+    "name_email_sim_tier": [
+      {
+        "name_email_sim_tier": "Sangat Rendah (<=0.25)",
+        "applications": 277280,
+        "frauds": 5013,
+        "avg_credit_risk": 127.12,
+        "avg_credit_limit": 466.59,
+        "total_credit_exposure": 129376920.0,
+        "fraud_credit_exposure": 3847020.0,
+        "app_share_pct": 27.73,
+        "fraud_share_pct": 45.45,
+        "fraud_rate_pct": 1.8079,
+        "lift_vs_baseline": 1.64
+      },
+      {
+        "name_email_sim_tier": "Rendah (0.25-0.50)",
+        "applications": 231780,
+        "frauds": 2110,
+        "avg_credit_risk": 130.45,
+        "avg_credit_limit": 504.31,
+        "total_credit_exposure": 116889240.0,
+        "fraud_credit_exposure": 1793850.0,
+        "app_share_pct": 23.18,
+        "fraud_share_pct": 19.13,
+        "fraud_rate_pct": 0.9103,
+        "lift_vs_baseline": 0.83
+      },
+      {
+        "name_email_sim_tier": "Sedang (0.50-0.75)",
+        "applications": 235124,
+        "frauds": 1816,
+        "avg_credit_risk": 128.79,
+        "avg_credit_limit": 528.65,
+        "total_credit_exposure": 124297570.0,
+        "fraud_credit_exposure": 1570830.0,
+        "app_share_pct": 23.51,
+        "fraud_share_pct": 16.47,
+        "fraud_rate_pct": 0.7724,
+        "lift_vs_baseline": 0.7
+      },
+      {
+        "name_email_sim_tier": "Tinggi (>0.75)",
+        "applications": 255816,
+        "frauds": 2090,
+        "avg_credit_risk": 137.7,
+        "avg_credit_limit": 567.94,
+        "total_credit_exposure": 145287280.0,
+        "fraud_credit_exposure": 1986340.0,
+        "app_share_pct": 25.58,
+        "fraud_share_pct": 18.95,
+        "fraud_rate_pct": 0.817,
+        "lift_vs_baseline": 0.74
+      }
+    ],
+    "risk_segment": [
+      {
+        "risk_segment": "Low Risk (0-2 Sinyal)",
+        "applications": 321148,
+        "frauds": 499,
+        "avg_credit_risk": 104.09,
+        "avg_credit_limit": 292.54,
+        "total_credit_exposure": 93947540.0,
+        "fraud_credit_exposure": 127330.0,
+        "app_share_pct": 32.11,
+        "fraud_share_pct": 4.52,
+        "fraud_rate_pct": 0.1554,
+        "lift_vs_baseline": 0.14
+      },
+      {
+        "risk_segment": "Medium Risk (3-4 Sinyal)",
+        "applications": 504682,
+        "frauds": 3513,
+        "avg_credit_risk": 124.49,
+        "avg_credit_limit": 472.19,
+        "total_credit_exposure": 238306210.0,
+        "fraud_credit_exposure": 1396140.0,
+        "app_share_pct": 50.47,
+        "fraud_share_pct": 31.85,
+        "fraud_rate_pct": 0.6961,
+        "lift_vs_baseline": 0.63
+      },
+      {
+        "risk_segment": "High Risk (>=5 Sinyal)",
+        "applications": 174170,
+        "frauds": 7017,
+        "avg_credit_risk": 199.42,
+        "avg_credit_limit": 1054.13,
+        "total_credit_exposure": 183597260.0,
+        "fraud_credit_exposure": 7674570.0,
+        "app_share_pct": 17.42,
+        "fraud_share_pct": 63.62,
+        "fraud_rate_pct": 4.0288,
+        "lift_vs_baseline": 3.65
+      }
+    ],
+    "email_type_label": [
+      {
+        "email_type_label": "Free Email",
+        "applications": 529886,
+        "frauds": 7291,
+        "avg_credit_risk": 128.61,
+        "avg_credit_limit": 506.09,
+        "total_credit_exposure": 268171880.0,
+        "fraud_credit_exposure": 6032380.0,
+        "app_share_pct": 52.99,
+        "fraud_share_pct": 66.11,
+        "fraud_rate_pct": 1.376,
+        "lift_vs_baseline": 1.25
+      },
+      {
+        "email_type_label": "Custom/Corporate Domain",
+        "applications": 470114,
+        "frauds": 3738,
+        "avg_credit_risk": 133.67,
+        "avg_credit_limit": 526.85,
+        "total_credit_exposure": 247679130.0,
+        "fraud_credit_exposure": 3165660.0,
+        "app_share_pct": 47.01,
+        "fraud_share_pct": 33.89,
+        "fraud_rate_pct": 0.7951,
+        "lift_vs_baseline": 0.72
+      }
+    ],
+    "foreign_request_label": [
+      {
+        "foreign_request_label": "Luar Negeri",
+        "applications": 25242,
+        "frauds": 555,
+        "avg_credit_risk": 138.03,
+        "avg_credit_limit": 588.41,
+        "total_credit_exposure": 14852550.0,
+        "fraud_credit_exposure": 511240.0,
+        "app_share_pct": 2.52,
+        "fraud_share_pct": 5.03,
+        "fraud_rate_pct": 2.1987,
+        "lift_vs_baseline": 1.99
+      },
+      {
+        "foreign_request_label": "Domestik",
+        "applications": 974758,
+        "frauds": 10474,
+        "avg_credit_risk": 130.81,
+        "avg_credit_limit": 513.97,
+        "total_credit_exposure": 500998460.0,
+        "fraud_credit_exposure": 8686800.0,
+        "app_share_pct": 97.48,
+        "fraud_share_pct": 94.97,
+        "fraud_rate_pct": 1.0745,
+        "lift_vs_baseline": 0.97
+      }
+    ],
+    "keep_alive_label": [
+      {
+        "keep_alive_label": "Keep-Alive Nonaktif",
+        "applications": 423053,
+        "frauds": 7261,
+        "avg_credit_risk": 133.52,
+        "avg_credit_limit": 528.35,
+        "total_credit_exposure": 223519770.0,
+        "fraud_credit_exposure": 6201170.0,
+        "app_share_pct": 42.31,
+        "fraud_share_pct": 65.84,
+        "fraud_rate_pct": 1.7163,
+        "lift_vs_baseline": 1.56
+      },
+      {
+        "keep_alive_label": "Keep-Alive Aktif",
+        "applications": 576947,
+        "frauds": 3768,
+        "avg_credit_risk": 129.13,
+        "avg_credit_limit": 506.69,
+        "total_credit_exposure": 292331240.0,
+        "fraud_credit_exposure": 2996870.0,
+        "app_share_pct": 57.69,
+        "fraud_share_pct": 34.16,
+        "fraud_rate_pct": 0.6531,
+        "lift_vs_baseline": 0.59
+      }
+    ],
+    "has_other_cards_label": [
+      {
+        "has_other_cards_label": "Tidak Punya Kartu Lain",
+        "applications": 777012,
+        "frauds": 10098,
+        "avg_credit_risk": 125.78,
+        "avg_credit_limit": 490.71,
+        "total_credit_exposure": 381287910.0,
+        "fraud_credit_exposure": 8319580.0,
+        "app_share_pct": 77.7,
+        "fraud_share_pct": 91.56,
+        "fraud_rate_pct": 1.2996,
+        "lift_vs_baseline": 1.18
+      },
+      {
+        "has_other_cards_label": "Punya Kartu Lain",
+        "applications": 222988,
+        "frauds": 931,
+        "avg_credit_risk": 149.13,
+        "avg_credit_limit": 603.45,
+        "total_credit_exposure": 134563100.0,
+        "fraud_credit_exposure": 878460.0,
+        "app_share_pct": 22.3,
+        "fraud_share_pct": 8.44,
+        "fraud_rate_pct": 0.4175,
+        "lift_vs_baseline": 0.38
+      }
+    ],
+    "phone_home_label": [
+      {
+        "phone_home_label": "Tidak Valid",
+        "applications": 582923,
+        "frauds": 8238,
+        "avg_credit_risk": 130.68,
+        "avg_credit_limit": 513.23,
+        "total_credit_exposure": 299172720.0,
+        "fraud_credit_exposure": 6920130.0,
+        "app_share_pct": 58.29,
+        "fraud_share_pct": 74.69,
+        "fraud_rate_pct": 1.4132,
+        "lift_vs_baseline": 1.28
+      },
+      {
+        "phone_home_label": "Telepon Rumah Valid",
+        "applications": 417077,
+        "frauds": 2791,
+        "avg_credit_risk": 131.42,
+        "avg_credit_limit": 519.52,
+        "total_credit_exposure": 216678290.0,
+        "fraud_credit_exposure": 2277910.0,
+        "app_share_pct": 41.71,
+        "fraud_share_pct": 25.31,
+        "fraud_rate_pct": 0.6692,
+        "lift_vs_baseline": 0.61
+      }
+    ],
+    "phone_mobile_label": [
+      {
+        "phone_mobile_label": "HP Tidak Valid",
+        "applications": 110324,
+        "frauds": 1648,
+        "avg_credit_risk": 130.17,
+        "avg_credit_limit": 545.88,
+        "total_credit_exposure": 60223750.0,
+        "fraud_credit_exposure": 1423950.0,
+        "app_share_pct": 11.03,
+        "fraud_share_pct": 14.94,
+        "fraud_rate_pct": 1.4938,
+        "lift_vs_baseline": 1.35
+      },
+      {
+        "phone_mobile_label": "HP Valid",
+        "applications": 889676,
+        "frauds": 9381,
+        "avg_credit_risk": 131.09,
+        "avg_credit_limit": 512.13,
+        "total_credit_exposure": 455627260.0,
+        "fraud_credit_exposure": 7774090.0,
+        "app_share_pct": 88.97,
+        "fraud_share_pct": 85.06,
+        "fraud_rate_pct": 1.0544,
+        "lift_vs_baseline": 0.96
+      }
+    ],
+    "prev_address_label": [
+      {
+        "prev_address_label": "Tanpa Riwayat Alamat Lama",
+        "applications": 712920,
+        "frauds": 10134,
+        "avg_credit_risk": 132.72,
+        "avg_credit_limit": 535.57,
+        "total_credit_exposure": 381818600.0,
+        "fraud_credit_exposure": 8515160.0,
+        "app_share_pct": 71.29,
+        "fraud_share_pct": 91.89,
+        "fraud_rate_pct": 1.4215,
+        "lift_vs_baseline": 1.29
+      },
+      {
+        "prev_address_label": "Ada Riwayat Alamat Lama",
+        "applications": 287080,
+        "frauds": 895,
+        "avg_credit_risk": 126.69,
+        "avg_credit_limit": 466.88,
+        "total_credit_exposure": 134032410.0,
+        "fraud_credit_exposure": 682880.0,
+        "app_share_pct": 28.71,
+        "fraud_share_pct": 8.11,
+        "fraud_rate_pct": 0.3118,
+        "lift_vs_baseline": 0.28
+      }
+    ],
+    "bank_history_label": [
+      {
+        "bank_history_label": "Tanpa Riwayat Bank",
+        "applications": 253635,
+        "frauds": 4140,
+        "avg_credit_risk": 131.51,
+        "avg_credit_limit": 483.7,
+        "total_credit_exposure": 122684460.0,
+        "fraud_credit_exposure": 3488890.0,
+        "app_share_pct": 25.36,
+        "fraud_share_pct": 37.54,
+        "fraud_rate_pct": 1.6323,
+        "lift_vs_baseline": 1.48
+      },
+      {
+        "bank_history_label": "Ada Riwayat Bank",
+        "applications": 746365,
+        "frauds": 6889,
+        "avg_credit_risk": 130.81,
+        "avg_credit_limit": 526.78,
+        "total_credit_exposure": 393166550.0,
+        "fraud_credit_exposure": 5709150.0,
+        "app_share_pct": 74.64,
+        "fraud_share_pct": 62.46,
+        "fraud_rate_pct": 0.923,
+        "lift_vs_baseline": 0.84
+      }
+    ]
+  },
+  "correlations_with_fraud": [
+    {
+      "feature": "risk_signal_count",
+      "pearson_r": 0.13827,
+      "abs_pearson_r": 0.13827,
+      "p_value": 0.0
+    },
+    {
+      "feature": "credit_risk_score",
+      "pearson_r": 0.07062,
+      "abs_pearson_r": 0.07062,
+      "p_value": 0.0
+    },
+    {
+      "feature": "proposed_credit_limit",
+      "pearson_r": 0.06891,
+      "abs_pearson_r": 0.06891,
+      "p_value": 0.0
+    },
+    {
+      "feature": "customer_age",
+      "pearson_r": 0.06296,
+      "abs_pearson_r": 0.06296,
+      "p_value": 0.0
+    },
+    {
+      "feature": "keep_alive_session",
+      "pearson_r": -0.0503,
+      "abs_pearson_r": 0.0503,
+      "p_value": 0.0
+    },
+    {
+      "feature": "income",
+      "pearson_r": 0.04508,
+      "abs_pearson_r": 0.04508,
+      "p_value": 0.0
+    },
+    {
+      "feature": "date_of_birth_distinct_emails_4w",
+      "pearson_r": -0.04322,
+      "abs_pearson_r": 0.04322,
+      "p_value": 0.0
+    },
+    {
+      "feature": "name_email_similarity",
+      "pearson_r": -0.03672,
+      "abs_pearson_r": 0.03672,
+      "p_value": 2.2555045287341978e-295
+    },
+    {
+      "feature": "device_distinct_emails_8w",
+      "pearson_r": 0.03654,
+      "abs_pearson_r": 0.03654,
+      "p_value": 1.9217870395302435e-292
+    },
+    {
+      "feature": "has_other_cards",
+      "pearson_r": -0.03516,
+      "abs_pearson_r": 0.03516,
+      "p_value": 6.347503401715308e-271
+    },
+    {
+      "feature": "phone_home_valid",
+      "pearson_r": -0.03513,
+      "abs_pearson_r": 0.03513,
+      "p_value": 1.7348994849355365e-270
+    },
+    {
+      "feature": "current_address_months_count",
+      "pearson_r": 0.03348,
+      "abs_pearson_r": 0.03348,
+      "p_value": 7.586131914702311e-245
+    },
+    {
+      "feature": "email_is_free",
+      "pearson_r": 0.02776,
+      "abs_pearson_r": 0.02776,
+      "p_value": 1.2167188766514474e-169
+    },
+    {
+      "feature": "intended_balcon_amount",
+      "pearson_r": -0.02452,
+      "abs_pearson_r": 0.02452,
+      "p_value": 7.408216720914924e-133
+    },
+    {
+      "feature": "bank_months_count",
+      "pearson_r": 0.02093,
+      "abs_pearson_r": 0.02093,
+      "p_value": 4.312880153758094e-73
+    },
+    {
+      "feature": "prev_address_months_count",
+      "pearson_r": 0.02008,
+      "abs_pearson_r": 0.02008,
+      "p_value": 5.238191411171278e-27
+    },
+    {
+      "feature": "velocity_6h",
+      "pearson_r": -0.0169,
+      "abs_pearson_r": 0.0169,
+      "p_value": 4.2486210077037725e-64
+    },
+    {
+      "feature": "foreign_request",
+      "pearson_r": 0.01688,
+      "abs_pearson_r": 0.01688,
+      "p_value": 5.7227304121906015e-64
+    },
+    {
+      "feature": "month",
+      "pearson_r": 0.01325,
+      "abs_pearson_r": 0.01325,
+      "p_value": 4.475818725846679e-40
+    },
+    {
+      "feature": "phone_mobile_valid",
+      "pearson_r": -0.01318,
+      "abs_pearson_r": 0.01318,
+      "p_value": 1.1403516457956109e-39
+    },
+    {
+      "feature": "bank_branch_count_8w",
+      "pearson_r": -0.01158,
+      "abs_pearson_r": 0.01158,
+      "p_value": 5.397590093754041e-31
+    },
+    {
+      "feature": "velocity_4w",
+      "pearson_r": -0.01154,
+      "abs_pearson_r": 0.01154,
+      "p_value": 8.687409457681792e-31
+    },
+    {
+      "feature": "velocity_24h",
+      "pearson_r": -0.01118,
+      "abs_pearson_r": 0.01118,
+      "p_value": 4.9218828027135115e-29
+    },
+    {
+      "feature": "session_length_in_minutes",
+      "pearson_r": 0.00897,
+      "abs_pearson_r": 0.00897,
+      "p_value": 3.100449652987852e-19
+    },
+    {
+      "feature": "zip_count_4w",
+      "pearson_r": 0.00521,
+      "abs_pearson_r": 0.00521,
+      "p_value": 1.8682838940697317e-07
+    },
+    {
+      "feature": "days_since_request",
+      "pearson_r": 0.00057,
+      "abs_pearson_r": 0.00057,
+      "p_value": 0.5705247727066217
+    }
+  ],
+  "statistical_tests": {
+    "numeric_mann_whitney_and_cohens_d": [
+      {
+        "feature": "risk_signal_count",
+        "fraud_mean": 5.0894,
+        "non_fraud_mean": 3.2001,
+        "fraud_median": 5.0,
+        "non_fraud_median": 3.0,
+        "cohens_d": 1.3368,
+        "mann_whitney_p": 0.0
+      },
+      {
+        "feature": "credit_risk_score",
+        "fraud_mean": 177.5904,
+        "non_fraud_mean": 130.4699,
+        "fraud_median": 178.0,
+        "non_fraud_median": 122.0,
+        "cohens_d": 0.6779,
+        "mann_whitney_p": 0.0
+      },
+      {
+        "feature": "proposed_credit_limit",
+        "fraud_mean": 833.9868,
+        "non_fraud_mean": 512.3032,
+        "fraud_median": 500.0,
+        "non_fraud_median": 200.0,
+        "cohens_d": 0.6614,
+        "mann_whitney_p": 0.0
+      },
+      {
+        "feature": "customer_age",
+        "fraud_mean": 40.8586,
+        "non_fraud_mean": 33.6091,
+        "fraud_median": 40.0,
+        "non_fraud_median": 30.0,
+        "cohens_d": 0.604,
+        "mann_whitney_p": 0.0
+      },
+      {
+        "feature": "keep_alive_session",
+        "fraud_mean": 0.3416,
+        "non_fraud_mean": 0.5796,
+        "fraud_median": 0.0,
+        "non_fraud_median": 1.0,
+        "cohens_d": -0.4822,
+        "mann_whitney_p": 0.0
+      },
+      {
+        "feature": "income",
+        "fraud_mean": 0.6866,
+        "non_fraud_mean": 0.5613,
+        "fraud_median": 0.8,
+        "non_fraud_median": 0.6,
+        "cohens_d": 0.4321,
+        "mann_whitney_p": 0.0
+      },
+      {
+        "feature": "date_of_birth_distinct_emails_4w",
+        "fraud_mean": 7.4432,
+        "non_fraud_mean": 9.5265,
+        "fraud_median": 7.0,
+        "non_fraud_median": 9.0,
+        "cohens_d": -0.4143,
+        "mann_whitney_p": 0.0
+      },
+      {
+        "feature": "prev_address_months_count",
+        "fraud_mean": 83.552,
+        "non_fraud_mean": 60.6486,
+        "fraud_median": 53.0,
+        "non_fraud_median": 34.0,
+        "cohens_d": 0.3603,
+        "mann_whitney_p": 6.279768582777481e-19
+      },
+      {
+        "feature": "name_email_similarity",
+        "fraud_mean": 0.3932,
+        "non_fraud_mean": 0.4948,
+        "fraud_median": 0.2924,
+        "non_fraud_median": 0.4936,
+        "cohens_d": -0.3518,
+        "mann_whitney_p": 3.138445197394131e-304
+      },
+      {
+        "feature": "device_distinct_emails_8w",
+        "fraud_mean": 1.0802,
+        "non_fraud_mean": 1.0184,
+        "fraud_median": 1.0,
+        "non_fraud_median": 1.0,
+        "cohens_d": 0.3501,
+        "mann_whitney_p": 6.976439296748455e-296
+      },
+      {
+        "feature": "has_other_cards",
+        "fraud_mean": 0.0844,
+        "non_fraud_mean": 0.2245,
+        "fraud_median": 0.0,
+        "non_fraud_median": 0.0,
+        "cohens_d": -0.3368,
+        "mann_whitney_p": 9.296732150049237e-271
+      },
+      {
+        "feature": "phone_home_valid",
+        "fraud_mean": 0.2531,
+        "non_fraud_mean": 0.4189,
+        "fraud_median": 0.0,
+        "non_fraud_median": 0.0,
+        "cohens_d": -0.3366,
+        "mann_whitney_p": 2.537834141335616e-270
+      },
+      {
+        "feature": "current_address_months_count",
+        "fraud_mean": 114.9483,
+        "non_fraud_mean": 86.649,
+        "fraud_median": 94.0,
+        "non_fraud_median": 52.0,
+        "cohens_d": 0.3203,
+        "mann_whitney_p": 0.0
+      },
+      {
+        "feature": "email_is_free",
+        "fraud_mean": 0.6611,
+        "non_fraud_mean": 0.5284,
+        "fraud_median": 1.0,
+        "non_fraud_median": 1.0,
+        "cohens_d": 0.2659,
+        "mann_whitney_p": 1.4109447737793466e-169
+      },
+      {
+        "feature": "intended_balcon_amount",
+        "fraud_mean": 3.962,
+        "non_fraud_mean": 8.7139,
+        "fraud_median": -0.9006,
+        "non_fraud_median": -0.8296,
+        "cohens_d": -0.2349,
+        "mann_whitney_p": 4.4392951503885385e-72
+      },
+      {
+        "feature": "bank_months_count",
+        "fraud_mean": 17.3623,
+        "non_fraud_mean": 14.8393,
+        "fraud_median": 20.0,
+        "non_fraud_median": 15.0,
+        "cohens_d": 0.2189,
+        "mann_whitney_p": 1.0621911570578401e-83
+      },
+      {
+        "feature": "velocity_6h",
+        "fraud_mean": 5183.9134,
+        "non_fraud_mean": 5670.9203,
+        "fraud_median": 4916.4647,
+        "non_fraud_median": 5324.7106,
+        "cohens_d": -0.1619,
+        "mann_whitney_p": 3.361112217238762e-61
+      },
+      {
+        "feature": "foreign_request",
+        "fraud_mean": 0.0503,
+        "non_fraud_mean": 0.025,
+        "fraud_median": 0.0,
+        "non_fraud_median": 0.0,
+        "cohens_d": 0.1617,
+        "mann_whitney_p": 5.839389601945782e-64
+      },
+      {
+        "feature": "month",
+        "fraud_mean": 3.566,
+        "non_fraud_mean": 3.2856,
+        "fraud_median": 4.0,
+        "non_fraud_median": 3.0,
+        "cohens_d": 0.1269,
+        "mann_whitney_p": 2.3790062250132613e-38
+      },
+      {
+        "feature": "phone_mobile_valid",
+        "fraud_mean": 0.8506,
+        "non_fraud_mean": 0.8901,
+        "fraud_median": 1.0,
+        "non_fraud_median": 1.0,
+        "cohens_d": -0.1262,
+        "mann_whitney_p": 1.1488863990261564e-39
+      },
+      {
+        "feature": "bank_branch_count_8w",
+        "fraud_mean": 133.9764,
+        "non_fraud_mean": 184.9237,
+        "fraud_median": 2.0,
+        "non_fraud_median": 9.0,
+        "cohens_d": -0.1109,
+        "mann_whitney_p": 4.4837698161381166e-228
+      },
+      {
+        "feature": "velocity_4w",
+        "fraud_mean": 4755.8442,
+        "non_fraud_mean": 4857.4446,
+        "fraud_median": 4827.6952,
+        "non_fraud_median": 4914.5789,
+        "cohens_d": -0.1105,
+        "mann_whitney_p": 1.1280970419042576e-41
+      },
+      {
+        "feature": "velocity_24h",
+        "fraud_mean": 4613.1388,
+        "non_fraud_mean": 4771.5288,
+        "fraud_median": 4665.7259,
+        "non_fraud_median": 4751.0271,
+        "cohens_d": -0.1071,
+        "mann_whitney_p": 7.81526023605056e-26
+      },
+      {
+        "feature": "session_length_in_minutes",
+        "fraud_mean": 8.2446,
+        "non_fraud_mean": 7.5546,
+        "fraud_median": 5.1293,
+        "non_fraud_median": 5.1228,
+        "cohens_d": 0.0859,
+        "mann_whitney_p": 0.039816830026331164
+      },
+      {
+        "feature": "zip_count_4w",
+        "fraud_mean": 1622.3115,
+        "non_fraud_mean": 1572.1387,
+        "fraud_median": 1328.0,
+        "non_fraud_median": 1262.0,
+        "cohens_d": 0.0499,
+        "mann_whitney_p": 1.2409194449866115e-10
+      },
+      {
+        "feature": "days_since_request",
+        "fraud_mean": 1.0546,
+        "non_fraud_mean": 1.0254,
+        "fraud_median": 0.0131,
+        "non_fraud_median": 0.0152,
+        "cohens_d": 0.0054,
+        "mann_whitney_p": 8.036951812931062e-46
+      }
+    ],
+    "categorical_chi_square": [
+      {
+        "feature": "risk_segment",
+        "chi2": 17079.51,
+        "dof": 2,
+        "p_value": 0.0,
+        "cramers_v": 0.13069
+      },
+      {
+        "feature": "housing_status",
+        "chi2": 13202.79,
+        "dof": 6,
+        "p_value": 0.0,
+        "cramers_v": 0.1149
+      },
+      {
+        "feature": "device_os",
+        "chi2": 6478.95,
+        "dof": 4,
+        "p_value": 0.0,
+        "cramers_v": 0.08049
+      },
+      {
+        "feature": "keep_alive_label",
+        "chi2": 2528.75,
+        "dof": 1,
+        "p_value": 0.0,
+        "cramers_v": 0.05029
+      },
+      {
+        "feature": "prev_address_label",
+        "chi2": 2309.71,
+        "dof": 1,
+        "p_value": 0.0,
+        "cramers_v": 0.04806
+      },
+      {
+        "feature": "employment_status",
+        "chi2": 1572.5,
+        "dof": 6,
+        "p_value": 0.0,
+        "cramers_v": 0.03965
+      },
+      {
+        "feature": "payment_type",
+        "chi2": 1528.34,
+        "dof": 4,
+        "p_value": 0.0,
+        "cramers_v": 0.03909
+      },
+      {
+        "feature": "has_other_cards_label",
+        "chi2": 1235.16,
+        "dof": 1,
+        "p_value": 1.3924587464911505e-270,
+        "cramers_v": 0.03514
+      },
+      {
+        "feature": "phone_home_label",
+        "chi2": 1233.28,
+        "dof": 1,
+        "p_value": 3.5679631893603174e-270,
+        "cramers_v": 0.03512
+      },
+      {
+        "feature": "bank_history_label",
+        "chi2": 872.43,
+        "dof": 1,
+        "p_value": 9.690970627306277e-192,
+        "cramers_v": 0.02954
+      },
+      {
+        "feature": "email_type_label",
+        "chi2": 769.95,
+        "dof": 1,
+        "p_value": 1.841219236496906e-169,
+        "cramers_v": 0.02775
+      },
+      {
+        "feature": "foreign_request_label",
+        "chi2": 284.06,
+        "dof": 1,
+        "p_value": 9.787931729792e-64,
+        "cramers_v": 0.01685
+      },
+      {
+        "feature": "phone_mobile_label",
+        "chi2": 173.3,
+        "dof": 1,
+        "p_value": 1.4065471447745812e-39,
+        "cramers_v": 0.01316
+      },
+      {
+        "feature": "source",
+        "chi2": 14.94,
+        "dof": 1,
+        "p_value": 0.00011111400181929854,
+        "cramers_v": 0.00386
+      }
+    ]
+  },
+  "cross_tab_high_risk": [
+    {
+      "housing_status": "BA",
+      "device_os": "windows",
+      "applications": 57928,
+      "frauds": 3918,
+      "fraud_rate_pct": 6.7636,
+      "fraud_share_pct": 35.52
+    },
+    {
+      "housing_status": "BC",
+      "device_os": "windows",
+      "applications": 92945,
+      "frauds": 1285,
+      "fraud_rate_pct": 1.3825,
+      "fraud_share_pct": 11.65
+    },
+    {
+      "housing_status": "BA",
+      "device_os": "other",
+      "applications": 56030,
+      "frauds": 1080,
+      "fraud_rate_pct": 1.9275,
+      "fraud_share_pct": 9.79
+    },
+    {
+      "housing_status": "BA",
+      "device_os": "linux",
+      "applications": 44953,
+      "frauds": 897,
+      "fraud_rate_pct": 1.9954,
+      "fraud_share_pct": 8.13
+    },
+    {
+      "housing_status": "BB",
+      "device_os": "windows",
+      "applications": 64914,
+      "frauds": 887,
+      "fraud_rate_pct": 1.3664,
+      "fraud_share_pct": 8.04
+    },
+    {
+      "housing_status": "BA",
+      "device_os": "macintosh",
+      "applications": 9525,
+      "frauds": 423,
+      "fraud_rate_pct": 4.4409,
+      "fraud_share_pct": 3.84
+    },
+    {
+      "housing_status": "BC",
+      "device_os": "linux",
+      "applications": 134571,
+      "frauds": 402,
+      "fraud_rate_pct": 0.2987,
+      "fraud_share_pct": 3.64
+    },
+    {
+      "housing_status": "BC",
+      "device_os": "other",
+      "applications": 118731,
+      "frauds": 379,
+      "fraud_rate_pct": 0.3192,
+      "fraud_share_pct": 3.44
+    },
+    {
+      "housing_status": "BB",
+      "device_os": "other",
+      "applications": 87836,
+      "frauds": 318,
+      "fraud_rate_pct": 0.362,
+      "fraud_share_pct": 2.88
+    },
+    {
+      "housing_status": "BB",
+      "device_os": "linux",
+      "applications": 99317,
+      "frauds": 285,
+      "fraud_rate_pct": 0.287,
+      "fraud_share_pct": 2.58
+    },
+    {
+      "housing_status": "BE",
+      "device_os": "windows",
+      "applications": 41107,
+      "frauds": 285,
+      "fraud_rate_pct": 0.6933,
+      "fraud_share_pct": 2.58
+    },
+    {
+      "housing_status": "BC",
+      "device_os": "macintosh",
+      "applications": 22914,
+      "frauds": 196,
+      "fraud_rate_pct": 0.8554,
+      "fraud_share_pct": 1.78
+    }
+  ],
+  "monthly_driver_shift": [
+    {
+      "month": 0,
+      "apps": 132440,
+      "frauds": 1500,
+      "ba_share_pct": 16.8,
+      "windows_share_pct": 24.17,
+      "avg_credit_risk": 117.27,
+      "avg_proposed_limit": 591.47,
+      "fraud_rate_pct": 1.1326
+    },
+    {
+      "month": 1,
+      "apps": 127620,
+      "frauds": 1198,
+      "ba_share_pct": 13.76,
+      "windows_share_pct": 27.4,
+      "avg_credit_risk": 109.01,
+      "avg_proposed_limit": 522.97,
+      "fraud_rate_pct": 0.9387
+    },
+    {
+      "month": 2,
+      "apps": 136979,
+      "frauds": 1198,
+      "ba_share_pct": 10.9,
+      "windows_share_pct": 26.89,
+      "avg_credit_risk": 111.47,
+      "avg_proposed_limit": 451.5,
+      "fraud_rate_pct": 0.8746
+    },
+    {
+      "month": 3,
+      "apps": 150936,
+      "frauds": 1392,
+      "ba_share_pct": 19.54,
+      "windows_share_pct": 26.79,
+      "avg_credit_risk": 145.85,
+      "avg_proposed_limit": 589.5,
+      "fraud_rate_pct": 0.9222
+    },
+    {
+      "month": 4,
+      "apps": 127691,
+      "frauds": 1452,
+      "ba_share_pct": 20.51,
+      "windows_share_pct": 29.9,
+      "avg_credit_risk": 136.97,
+      "avg_proposed_limit": 507.62,
+      "fraud_rate_pct": 1.1371
+    },
+    {
+      "month": 5,
+      "apps": 119323,
+      "frauds": 1411,
+      "ba_share_pct": 16.22,
+      "windows_share_pct": 25.56,
+      "avg_credit_risk": 142.28,
+      "avg_proposed_limit": 478.77,
+      "fraud_rate_pct": 1.1825
+    },
+    {
+      "month": 6,
+      "apps": 108168,
+      "frauds": 1450,
+      "ba_share_pct": 19.15,
+      "windows_share_pct": 23.52,
+      "avg_credit_risk": 148.21,
+      "avg_proposed_limit": 489.14,
+      "fraud_rate_pct": 1.3405
+    },
+    {
+      "month": 7,
+      "apps": 96843,
+      "frauds": 1428,
+      "ba_share_pct": 19.81,
+      "windows_share_pct": 25.96,
+      "avg_credit_risk": 142.11,
+      "avg_proposed_limit": 465.66,
+      "fraud_rate_pct": 1.4746
+    }
+  ]
+}

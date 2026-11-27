@@ -1,0 +1,8 @@
+relationship 1d6ad58c-25d7-40ff-8331-1d3d3fa10f01
+	fromColumn: Fact_Applications.month
+	toColumn: Dim_Month.month
+
+relationship 3569a1cd-1898-46d2-94fe-cfa3b0cfdbda
+	fromColumn: Variant_Benchmark.month
+	toColumn: Dim_Month.month
+

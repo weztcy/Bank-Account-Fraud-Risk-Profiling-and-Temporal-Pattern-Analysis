@@ -1,0 +1,438 @@
+{
+  "compatibilityLevel": 1567,
+  "model": {
+    "culture": "en-US",
+    "defaultPowerBIDataSourceVersion": "powerBI_V3",
+    "tables": [
+      {
+        "name": "Fact_Applications",
+        "columns": [
+          {
+            "name": "application_id",
+            "dataType": "int64",
+            "sourceColumn": "application_id",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "month",
+            "dataType": "int64",
+            "sourceColumn": "month",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "fraud_bool",
+            "dataType": "int64",
+            "sourceColumn": "fraud_bool",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "fraud_status",
+            "dataType": "string",
+            "sourceColumn": "fraud_status",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "income",
+            "dataType": "double",
+            "sourceColumn": "income",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "income_tier",
+            "dataType": "string",
+            "sourceColumn": "income_tier",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "customer_age",
+            "dataType": "int64",
+            "sourceColumn": "customer_age",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "age_group",
+            "dataType": "string",
+            "sourceColumn": "age_group",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "credit_risk_score",
+            "dataType": "int64",
+            "sourceColumn": "credit_risk_score",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "credit_risk_tier",
+            "dataType": "string",
+            "sourceColumn": "credit_risk_tier",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "proposed_credit_limit",
+            "dataType": "double",
+            "sourceColumn": "proposed_credit_limit",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "credit_limit_tier",
+            "dataType": "string",
+            "sourceColumn": "credit_limit_tier",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "name_email_similarity",
+            "dataType": "double",
+            "sourceColumn": "name_email_similarity",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "name_email_sim_tier",
+            "dataType": "string",
+            "sourceColumn": "name_email_sim_tier",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "housing_status",
+            "dataType": "string",
+            "sourceColumn": "housing_status",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "device_os",
+            "dataType": "string",
+            "sourceColumn": "device_os",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "employment_status",
+            "dataType": "string",
+            "sourceColumn": "employment_status",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "payment_type",
+            "dataType": "string",
+            "sourceColumn": "payment_type",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "source",
+            "dataType": "string",
+            "sourceColumn": "source",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "velocity_6h",
+            "dataType": "double",
+            "sourceColumn": "velocity_6h",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "velocity_6h_tier",
+            "dataType": "string",
+            "sourceColumn": "velocity_6h_tier",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "session_length_in_minutes",
+            "dataType": "double",
+            "sourceColumn": "session_length_in_minutes",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "session_length_tier",
+            "dataType": "string",
+            "sourceColumn": "session_length_tier",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "email_type_label",
+            "dataType": "string",
+            "sourceColumn": "email_type_label",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "foreign_request_label",
+            "dataType": "string",
+            "sourceColumn": "foreign_request_label",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "keep_alive_label",
+            "dataType": "string",
+            "sourceColumn": "keep_alive_label",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "has_other_cards_label",
+            "dataType": "string",
+            "sourceColumn": "has_other_cards_label",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "phone_home_label",
+            "dataType": "string",
+            "sourceColumn": "phone_home_label",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "prev_address_label",
+            "dataType": "string",
+            "sourceColumn": "prev_address_label",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "bank_history_label",
+            "dataType": "string",
+            "sourceColumn": "bank_history_label",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "risk_signal_count",
+            "dataType": "int64",
+            "sourceColumn": "risk_signal_count",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "risk_segment",
+            "dataType": "string",
+            "sourceColumn": "risk_segment",
+            "summarizeBy": "none"
+          }
+        ],
+        "measures": [
+          {
+            "name": "Total Applications",
+            "expression": "COUNTROWS ( Fact_Applications )",
+            "formatString": "#,##0"
+          },
+          {
+            "name": "Total Fraud Cases",
+            "expression": "SUM ( Fact_Applications[fraud_bool] )",
+            "formatString": "#,##0"
+          },
+          {
+            "name": "Fraud Rate",
+            "expression": "DIVIDE ( [Total Fraud Cases], [Total Applications], 0 )",
+            "formatString": "0.00%"
+          },
+          {
+            "name": "Baseline Fraud Rate",
+            "expression": "CALCULATE ( [Fraud Rate], ALL ( Fact_Applications ), ALL ( Dim_Month ) )",
+            "formatString": "0.00%"
+          },
+          {
+            "name": "Risk Lift",
+            "expression": "DIVIDE ( [Fraud Rate], [Baseline Fraud Rate], 0 )",
+            "formatString": "0.00\"x\""
+          },
+          {
+            "name": "Fraud Share",
+            "expression": "DIVIDE ( [Total Fraud Cases], CALCULATE ( [Total Fraud Cases], ALL ( Fact_Applications ), ALL ( Dim_Month ) ), 0 )",
+            "formatString": "0.0%"
+          },
+          {
+            "name": "Total Credit Exposure",
+            "expression": "SUM ( Fact_Applications[proposed_credit_limit] )",
+            "formatString": "#,##0"
+          },
+          {
+            "name": "Fraud Credit Exposure",
+            "expression": "CALCULATE ( SUM ( Fact_Applications[proposed_credit_limit] ), Fact_Applications[fraud_bool] = 1 )",
+            "formatString": "#,##0"
+          },
+          {
+            "name": "Fraud Exposure Share",
+            "expression": "DIVIDE ( [Fraud Credit Exposure], [Total Credit Exposure], 0 )",
+            "formatString": "0.00%"
+          },
+          {
+            "name": "Avg Credit Limit Fraud",
+            "expression": "CALCULATE ( AVERAGE ( Fact_Applications[proposed_credit_limit] ), Fact_Applications[fraud_bool] = 1 )",
+            "formatString": "#,##0"
+          },
+          {
+            "name": "Avg Credit Risk Fraud",
+            "expression": "CALCULATE ( AVERAGE ( Fact_Applications[credit_risk_score] ), Fact_Applications[fraud_bool] = 1 )",
+            "formatString": "#,##0.0"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "Fact_Applications",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Source = Csv.Document(File.Contents(\"D:\\Business_Intelligence_Datasets\\03. Power BI\\10_bank-account-fraud-dataset-neurips-2022\\dataset\\base_transformed.csv\"), [Delimiter=\",\", Columns=60, Encoding=65001, QuoteStyle=QuoteStyle.None]),",
+                "    PromotedHeaders = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),",
+                "    SelectedColumns = Table.SelectColumns(PromotedHeaders, {\"application_id\", \"month\", \"fraud_bool\", \"fraud_status\", \"income\", \"income_tier\", \"customer_age\", \"age_group\", \"credit_risk_score\", \"credit_risk_tier\", \"proposed_credit_limit\", \"credit_limit_tier\", \"name_email_similarity\", \"name_email_sim_tier\", \"housing_status\", \"device_os\", \"employment_status\", \"payment_type\", \"source\", \"velocity_6h\", \"velocity_6h_tier\", \"session_length_in_minutes\", \"session_length_tier\", \"email_type_label\", \"foreign_request_label\", \"keep_alive_label\", \"has_other_cards_label\", \"phone_home_label\", \"prev_address_label\", \"bank_history_label\", \"risk_signal_count\", \"risk_segment\"}),",
+                "    ChangedTypes = Table.TransformColumnTypes(SelectedColumns, {{\"application_id\", Int64.Type}, {\"month\", Int64.Type}, {\"fraud_bool\", Int64.Type}, {\"fraud_status\", type text}, {\"income\", type number}, {\"income_tier\", type text}, {\"customer_age\", Int64.Type}, {\"age_group\", type text}, {\"credit_risk_score\", Int64.Type}, {\"credit_risk_tier\", type text}, {\"proposed_credit_limit\", type number}, {\"credit_limit_tier\", type text}, {\"name_email_similarity\", type number}, {\"name_email_sim_tier\", type text}, {\"housing_status\", type text}, {\"device_os\", type text}, {\"employment_status\", type text}, {\"payment_type\", type text}, {\"source\", type text}, {\"velocity_6h\", type number}, {\"velocity_6h_tier\", type text}, {\"session_length_in_minutes\", type number}, {\"session_length_tier\", type text}, {\"email_type_label\", type text}, {\"foreign_request_label\", type text}, {\"keep_alive_label\", type text}, {\"has_other_cards_label\", type text}, {\"phone_home_label\", type text}, {\"prev_address_label\", type text}, {\"bank_history_label\", type text}, {\"risk_signal_count\", Int64.Type}, {\"risk_segment\", type text}}, \"en-US\")",
+                "in",
+                "    ChangedTypes"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "name": "Dim_Month",
+        "columns": [
+          {
+            "name": "month",
+            "dataType": "int64",
+            "sourceColumn": "month",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "month_label",
+            "dataType": "string",
+            "sourceColumn": "month_label",
+            "sortByColumn": "month",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "month_period",
+            "dataType": "string",
+            "sourceColumn": "month_period",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "total_applications",
+            "dataType": "int64",
+            "sourceColumn": "total_applications",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "total_frauds",
+            "dataType": "int64",
+            "sourceColumn": "total_frauds",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "total_credit_exposure",
+            "dataType": "double",
+            "sourceColumn": "total_credit_exposure",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "fraud_credit_exposure",
+            "dataType": "double",
+            "sourceColumn": "fraud_credit_exposure",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "fraud_rate_pct",
+            "dataType": "double",
+            "sourceColumn": "fraud_rate_pct",
+            "summarizeBy": "none"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "Dim_Month",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Source = Csv.Document(File.Contents(\"D:\\Business_Intelligence_Datasets\\03. Power BI\\10_bank-account-fraud-dataset-neurips-2022\\dataset\\dim_month.csv\"), [Delimiter=\",\", Columns=8, Encoding=65001, QuoteStyle=QuoteStyle.None]),",
+                "    PromotedHeaders = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),",
+                "    ChangedTypes = Table.TransformColumnTypes(PromotedHeaders, {{\"month\", Int64.Type}, {\"month_label\", type text}, {\"month_period\", type text}, {\"total_applications\", Int64.Type}, {\"total_frauds\", Int64.Type}, {\"total_credit_exposure\", type number}, {\"fraud_credit_exposure\", type number}, {\"fraud_rate_pct\", type number}}, \"en-US\")",
+                "in",
+                "    ChangedTypes"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "name": "Variant_Benchmark",
+        "columns": [
+          {
+            "name": "month",
+            "dataType": "int64",
+            "sourceColumn": "month",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "applications",
+            "dataType": "int64",
+            "sourceColumn": "applications",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "frauds",
+            "dataType": "int64",
+            "sourceColumn": "frauds",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "avg_credit_risk",
+            "dataType": "double",
+            "sourceColumn": "avg_credit_risk",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "total_proposed_limit",
+            "dataType": "double",
+            "sourceColumn": "total_proposed_limit",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "dataset_variant",
+            "dataType": "string",
+            "sourceColumn": "dataset_variant",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "month_label",
+            "dataType": "string",
+            "sourceColumn": "month_label",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "fraud_rate_pct",
+            "dataType": "double",
+            "sourceColumn": "fraud_rate_pct",
+            "summarizeBy": "none"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "Variant_Benchmark",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Source = Csv.Document(File.Contents(\"D:\\Business_Intelligence_Datasets\\03. Power BI\\10_bank-account-fraud-dataset-neurips-2022\\dataset\\variant_monthly_benchmark.csv\"), [Delimiter=\",\", Columns=8, Encoding=65001, QuoteStyle=QuoteStyle.None]),",
+                "    PromotedHeaders = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),",
+                "    ChangedTypes = Table.TransformColumnTypes(PromotedHeaders, {{\"month\", Int64.Type}, {\"applications\", Int64.Type}, {\"frauds\", Int64.Type}, {\"avg_credit_risk\", type number}, {\"total_proposed_limit\", type number}, {\"dataset_variant\", type text}, {\"month_label\", type text}, {\"fraud_rate_pct\", type number}}, \"en-US\")",
+                "in",
+                "    ChangedTypes"
+              ]
+            }
+          }
+        ]
+      }
+    ],
+    "relationships": [
+      {
+        "name": "b5fd5a4a-f419-4e49-9f02-d875c99e379a",
+        "fromTable": "Fact_Applications",
+        "fromColumn": "month",
+        "toTable": "Dim_Month",
+        "toColumn": "month"
+      },
+      {
+        "name": "d327178c-a42d-428c-a13b-048d6197e6a2",
+        "fromTable": "Variant_Benchmark",
+        "fromColumn": "month",
+        "toTable": "Dim_Month",
+        "toColumn": "month"
+      }
+    ]
+  }
+}

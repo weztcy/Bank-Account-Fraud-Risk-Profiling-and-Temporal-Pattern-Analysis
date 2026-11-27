@@ -1,0 +1,96 @@
+{
+  "cleaning": {
+    "raw_rows": 1000000,
+    "raw_cols": 32,
+    "interventions": [
+      {
+        "column": "prev_address_months_count",
+        "issue": "Sentinel value -1 representing missing/not-applicable",
+        "affected_rows": 712920,
+        "affected_pct": 71.292,
+        "treatment": "Replaced -1 with NaN and added binary indicator column"
+      },
+      {
+        "column": "current_address_months_count",
+        "issue": "Sentinel value -1 representing missing/not-applicable",
+        "affected_rows": 4254,
+        "affected_pct": 0.4254,
+        "treatment": "Replaced -1 with NaN and added binary indicator column"
+      },
+      {
+        "column": "bank_months_count",
+        "issue": "Sentinel value -1 representing missing/not-applicable",
+        "affected_rows": 253635,
+        "affected_pct": 25.3635,
+        "treatment": "Replaced -1 with NaN and added binary indicator column"
+      },
+      {
+        "column": "session_length_in_minutes",
+        "issue": "Sentinel value -1 representing missing/not-applicable",
+        "affected_rows": 2015,
+        "affected_pct": 0.2015,
+        "treatment": "Replaced -1 with NaN and added binary indicator column"
+      },
+      {
+        "column": "device_distinct_emails_8w",
+        "issue": "Sentinel value -1 representing missing/not-applicable",
+        "affected_rows": 359,
+        "affected_pct": 0.0359,
+        "treatment": "Replaced -1 with NaN and added binary indicator column"
+      },
+      {
+        "column": "velocity_6h",
+        "issue": "Negative application velocity (< 0) due to synthetic noise",
+        "affected_rows": 44,
+        "affected_pct": 0.0044,
+        "treatment": "Set negative values to NaN and recorded velocity_6h_was_negative flag"
+      },
+      {
+        "column": "intended_balcon_amount",
+        "issue": "Negative balance transfer amounts (< 0) indicating no balance transfer / noise",
+        "affected_rows": 742523,
+        "affected_pct": 74.2523,
+        "treatment": "Preserved original values, added has_intended_balcon flag and intended_balcon_amount_clean (NaN when < 0)"
+      },
+      {
+        "column": "device_fraud_count",
+        "issue": "Zero variance (all 1,000,000 rows equal 0)",
+        "affected_rows": 1000000,
+        "affected_pct": 100.0,
+        "treatment": "Retained in base_cleaned.csv for auditability; excluded from analytical fact table base_transformed.csv"
+      }
+    ]
+  },
+  "cleaned_rows": 1000000,
+  "cleaned_cols": 41,
+  "transformed_rows": 1000000,
+  "transformed_cols": 60,
+  "reconciliation": {
+    "raw_fraud_sum": 11029,
+    "cleaned_fraud_sum": 11029,
+    "transformed_fraud_sum": 11029,
+    "raw_proposed_credit_limit_sum": 515851010.0,
+    "transformed_proposed_credit_limit_sum": 515851010.0,
+    "exact_match": true
+  },
+  "risk_segment_summary": [
+    {
+      "risk_segment": "High Risk (>=5 Sinyal)",
+      "applications": 174170,
+      "frauds": 7017,
+      "fraud_rate_pct": 4.0288
+    },
+    {
+      "risk_segment": "Low Risk (0-2 Sinyal)",
+      "applications": 321148,
+      "frauds": 499,
+      "fraud_rate_pct": 0.1554
+    },
+    {
+      "risk_segment": "Medium Risk (3-4 Sinyal)",
+      "applications": 504682,
+      "frauds": 3513,
+      "fraud_rate_pct": 0.6961
+    }
+  ]
+}

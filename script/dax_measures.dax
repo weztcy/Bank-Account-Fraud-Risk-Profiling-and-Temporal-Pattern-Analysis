@@ -1,0 +1,71 @@
+// ============================================================================
+// DAX Measures - Bank Account Fraud Risk Profiling and Temporal Pattern Analysis
+// Table: Fact_Applications
+// ============================================================================
+
+Total Applications =
+COUNTROWS ( Fact_Applications )
+
+Total Fraud Cases =
+SUM ( Fact_Applications[fraud_bool] )
+
+Total Non-Fraud Cases =
+[Total Applications] - [Total Fraud Cases]
+
+Fraud Rate =
+DIVIDE ( [Total Fraud Cases], [Total Applications], 0 )
+
+Baseline Fraud Rate =
+CALCULATE ( [Fraud Rate], ALL ( Fact_Applications ), ALL ( Dim_Month ) )
+
+Risk Lift =
+DIVIDE ( [Fraud Rate], [Baseline Fraud Rate], 0 )
+
+Fraud Share =
+DIVIDE (
+    [Total Fraud Cases],
+    CALCULATE ( [Total Fraud Cases], ALL ( Fact_Applications ), ALL ( Dim_Month ) ),
+    0
+)
+
+Total Credit Exposure =
+SUM ( Fact_Applications[proposed_credit_limit] )
+
+Fraud Credit Exposure =
+CALCULATE (
+    SUM ( Fact_Applications[proposed_credit_limit] ),
+    Fact_Applications[fraud_bool] = 1
+)
+
+Fraud Exposure Share =
+DIVIDE ( [Fraud Credit Exposure], [Total Credit Exposure], 0 )
+
+Avg Credit Limit All =
+AVERAGE ( Fact_Applications[proposed_credit_limit] )
+
+Avg Credit Limit Fraud =
+CALCULATE (
+    AVERAGE ( Fact_Applications[proposed_credit_limit] ),
+    Fact_Applications[fraud_bool] = 1
+)
+
+Avg Credit Limit Non-Fraud =
+CALCULATE (
+    AVERAGE ( Fact_Applications[proposed_credit_limit] ),
+    Fact_Applications[fraud_bool] = 0
+)
+
+Avg Credit Risk All =
+AVERAGE ( Fact_Applications[credit_risk_score] )
+
+Avg Credit Risk Fraud =
+CALCULATE (
+    AVERAGE ( Fact_Applications[credit_risk_score] ),
+    Fact_Applications[fraud_bool] = 1
+)
+
+Avg Credit Risk Non-Fraud =
+CALCULATE (
+    AVERAGE ( Fact_Applications[credit_risk_score] ),
+    Fact_Applications[fraud_bool] = 0
+)
