@@ -4,7 +4,7 @@ import numpy as np
 import pandas as pd
 from scipy import stats
 
-OUT_JSON = Path("script/analysis_results.json")
+OUT_JSON = Path("scripts/analysis_results.json")
 
 
 def cohens_d(a: np.ndarray, b: np.ndarray) -> float:

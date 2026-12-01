@@ -6,7 +6,7 @@ import pandas as pd
 
 VIZ_DIR = Path("visualization")
 VIZ_DIR.mkdir(exist_ok=True)
-ANALYSIS = json.loads(Path("script/analysis_results.json").read_text(encoding="utf-8"))
+ANALYSIS = json.loads(Path("scripts/analysis_results.json").read_text(encoding="utf-8"))
 BENCH = pd.read_csv("dataset/variant_monthly_benchmark.csv")
 
 BG = "#0B1120"

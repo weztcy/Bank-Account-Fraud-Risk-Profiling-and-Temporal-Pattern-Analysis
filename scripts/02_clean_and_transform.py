@@ -4,7 +4,7 @@ import numpy as np
 import pandas as pd
 
 DATASET_DIR = Path("dataset")
-OUT_VALIDATION = Path("script/cleaning_transformation_validation.json")
+OUT_VALIDATION = Path("scripts/cleaning_transformation_validation.json")
 
 
 def build_cleaned_and_transformed():

@@ -69,7 +69,7 @@ The project follows the standardized 10-stage analytical workflow, with full tec
 
 ## Data Cleaning
 
-Although `Base.csv` contains zero physical `NaN` cells and zero exact duplicate rows across all 1,000,000 records, profiling revealed implicit missingness encoded as `-1` sentinels, synthetic noise in velocity and balance-transfer fields, a zero-variance column (`device_fraud_count`), and no primary key. All cleaning steps preserve 100% of rows (`1,000,000`), fraud cases (`11,029`), and total proposed credit limits (`515,851,010.0`), verified in [cleaning_transformation_validation.json](script/cleaning_transformation_validation.json).
+Although `Base.csv` contains zero physical `NaN` cells and zero exact duplicate rows across all 1,000,000 records, profiling revealed implicit missingness encoded as `-1` sentinels, synthetic noise in velocity and balance-transfer fields, a zero-variance column (`device_fraud_count`), and no primary key. All cleaning steps preserve 100% of rows (`1,000,000`), fraud cases (`11,029`), and total proposed credit limits (`515,851,010.0`), verified in [cleaning_transformation_validation.json](scripts/cleaning_transformation_validation.json).
 
 | Column / Target | Issue Identified | Affected Rows | Cleaning Action |
 | :--- | :--- | ---: | :--- |
@@ -89,7 +89,7 @@ Although `Base.csv` contains zero physical `NaN` cells and zero exact duplicate 
 
 ## Data Transformation & Preparation
 
-Using [02_clean_and_transform.py](script/02_clean_and_transform.py) and replicated in [power_query_m_scripts.m](script/power_query_m_scripts.m), the cleaned dataset was enriched from 41 to 60 columns (`base_transformed.csv`) and paired with two aggregated companion tables for Star Schema modeling in Power BI.
+Using [02_clean_and_transform.py](scripts/02_clean_and_transform.py) and replicated in [power_query_m_scripts.m](scripts/power_query_m_scripts.m), the cleaned dataset was enriched from 41 to 60 columns (`base_transformed.csv`) and paired with two aggregated companion tables for Star Schema modeling in Power BI.
 
 | Output / Feature Group | Structure & Logic | Purpose in Model |
 | :--- | :--- | :--- |
@@ -105,7 +105,7 @@ Using [02_clean_and_transform.py](script/02_clean_and_transform.py) and replicat
 
 ## Statistical Analysis
 
-Because the dataset contains $N = 1,000,000$ observations and skewed numeric distributions, hypothesis testing in [03_eda_and_analysis.py](script/03_eda_and_analysis.py) pairs non-parametric Mann-Whitney U and Chi-Square tests with effect-size metrics (**Cohen's d** and **Cramér's V**) rather than relying on $p$-values alone. All statistical outputs are stored in [analysis_results.json](script/analysis_results.json).
+Because the dataset contains $N = 1,000,000$ observations and skewed numeric distributions, hypothesis testing in [03_eda_and_analysis.py](scripts/03_eda_and_analysis.py) pairs non-parametric Mann-Whitney U and Chi-Square tests with effect-size metrics (**Cohen's d** and **Cramér's V**) rather than relying on $p$-values alone. All statistical outputs are stored in [analysis_results.json](scripts/analysis_results.json).
 
 | Feature | Test Applied | Fraud vs Non-Fraud / DoF | Effect Size | Interpretation |
 | :--- | :--- | :--- | :--- | :--- |
@@ -119,7 +119,7 @@ Because the dataset contains $N = 1,000,000$ observations and skewed numeric dis
 | `device_os` | Chi-Square ($\chi^2 = 6,478.95$) | DoF `4` ($p < 10^{-300}$) | `V = 0.08049` | Strong telemetry differentiator (`windows` = `2.47%`) |
 
 ```python
-# Excerpt from script/03_eda_and_analysis.py (lines 122-166)
+# Excerpt from scripts/03_eda_and_analysis.py (lines 122-166)
 for col in num_features:
     valid = df[[col, "fraud_bool"]].dropna()
     r_val, p_val = stats.pearsonr(valid[col], valid["fraud_bool"])
@@ -161,7 +161,7 @@ Key fields modeled in `Fact_Applications` (`base_transformed.csv`), `Dim_Month` 
 
 ## Data Pipeline & ETL
 
-The end-to-end analytical pipeline extracts raw records from the six NeurIPS 2022 BAF CSV files, validates data quality and statistical distributions in Python, materializes Star Schema CSVs, and compiles a native Power BI Project (`PBIP`) whose DAX measures are cross-checked against Python outputs via Analysis Services (`script/dax_validation.json`).
+The end-to-end analytical pipeline extracts raw records from the six NeurIPS 2022 BAF CSV files, validates data quality and statistical distributions in Python, materializes Star Schema CSVs, and compiles a native Power BI Project (`PBIP`) whose DAX measures are cross-checked against Python outputs via Analysis Services (`scripts/dax_validation.json`).
 
 ```mermaid
 flowchart LR
@@ -199,8 +199,8 @@ The dashboard canvas is organized into five horizontal rows: a header bar paired
 
 **Deliverable & Access Links:**
 - **Power BI Project Entry Point**: [Bank_Account_Fraud_Analysis.pbip](dashboard/Bank_Account_Fraud_Analysis.pbip)
-- **DAX Measures Definition**: [dax_measures.dax](script/dax_measures.dax)
-- **Power Query M Scripts**: [power_query_m_scripts.m](script/power_query_m_scripts.m)
+- **DAX Measures Definition**: [dax_measures.dax](scripts/dax_measures.dax)
+- **Power Query M Scripts**: [power_query_m_scripts.m](scripts/power_query_m_scripts.m)
 
 ## Data Visualizations
 
@@ -337,18 +337,18 @@ Follow the steps below to reproduce the Python profiling, cleaning, transformati
 1. **Prepare Local Environment & Raw Datasets**: Ensure Python 3 (`pandas`, `numpy`, `scipy`, `matplotlib`) and Microsoft Power BI Desktop are installed, and place `Base.csv` plus `Variant I.csv`–`Variant V.csv` inside `dataset/`.
 2. **Run Data Profiling**:
    ```powershell
-   python script/01_profile_datasets.py
+   python scripts/01_profile_datasets.py
    ```
 3. **Run Cleaning & Star Schema Transformation**:
    ```powershell
-   python script/02_clean_and_transform.py
+   python scripts/02_clean_and_transform.py
    ```
 4. **Run Statistical Analysis & EDA Chart Generation**:
    ```powershell
-   python script/03_eda_and_analysis.py
-   python script/05_generate_eda_charts.py
+   python scripts/03_eda_and_analysis.py
+   python scripts/05_generate_eda_charts.py
    ```
-5. **Open & Refresh Power BI Project**: Open [Bank_Account_Fraud_Analysis.pbip](dashboard/Bank_Account_Fraud_Analysis.pbip) in Power BI Desktop, update the local CSV file path in Power Query M ([power_query_m_scripts.m](script/power_query_m_scripts.m)) if running from a different directory, and click **Refresh** to load `Fact_Applications`, `Dim_Month`, and `Variant_Benchmark`.
+5. **Open & Refresh Power BI Project**: Open [Bank_Account_Fraud_Analysis.pbip](dashboard/Bank_Account_Fraud_Analysis.pbip) in Power BI Desktop, update the local CSV file path in Power Query M ([power_query_m_scripts.m](scripts/power_query_m_scripts.m)) if running from a different directory, and click **Refresh** to load `Fact_Applications`, `Dim_Month`, and `Variant_Benchmark`.
 
 ## Contributing
 

@@ -4,7 +4,7 @@ import numpy as np
 import pandas as pd
 
 DATASET_DIR = Path("dataset")
-OUT_JSON = Path("script/profiling_summary.json")
+OUT_JSON = Path("scripts/profiling_summary.json")
 
 
 def profile_all_variants() -> dict:
