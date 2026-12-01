@@ -43,7 +43,7 @@ The analytical foundation originates from the NeurIPS 2022 Bank Account Fraud (B
 
 | Category | Technology | Purpose |
 | :--- | :--- | :--- |
-| Programming Language | Python | Automated profiling, data cleaning, feature engineering, statistical testing, and PBIP generation |
+| Programming Language | Python | Automated profiling, data cleaning, feature engineering, statistical testing, and EDA visualization |
 | Data Processing | Pandas, NumPy | Vectorized sentinel handling, binning tiers, composite risk-signal scoring, and table aggregations |
 | Statistical Analysis | SciPy | Mann-Whitney U tests, point-biserial Pearson correlation, Chi-Square tests, Cohen's d, and Cramér's V |
 | BI Modeling & Transformation | Power BI Desktop, Power Query M | Star Schema semantic modeling (`PBIP`/`TMDL`) and typed CSV ingestion queries |
@@ -169,14 +169,14 @@ flowchart LR
     B --> C["02_clean_and_transform.py<br/>(Sentinel & Noise Remediation)"]
     C --> D["Star Schema CSVs<br/>(base_transformed, dim_month,<br/>variant_monthly_benchmark)"]
     D --> E["03_eda_and_analysis.py<br/>(analysis_results.json)"]
-    D --> F["Power Query M & TMDL<br/>(04_build_pbip.py + DAX)"]
+    D --> F["Power Query M & TMDL<br/>(Semantic Model + DAX)"]
     F --> G["Power BI PBIP Dashboard<br/>(dax_validation.json Verified)"]
 ```
 
 1. **Profiling (`01_profile_datasets.py`)**: Scans all 6,000,000 rows across `Base.csv` and `Variant I`–`V` to inventory schemas, duplicates, `-1` sentinels, IQR outliers, and monthly baselines.
 2. **Cleaning & Star Schema Build (`02_clean_and_transform.py`)**: Remediates `-1` sentinels and negative noise without row loss, engineers 7 risk tiers and `risk_segment`, and outputs `base_cleaned.csv`, `base_transformed.csv`, `dim_month.csv`, and `variant_monthly_benchmark.csv` with 100% numeric reconciliation (`cleaning_transformation_validation.json`).
 3. **Statistical Validation (`03_eda_and_analysis.py`)**: Executes group aggregations, cross-tabulations (`housing_status x device_os`), Pearson correlations, Mann-Whitney U, Cohen's d, Chi-Square, and Cramér's V into `analysis_results.json`.
-4. **Semantic Model & PBIP Assembly (`04_build_pbip.py`, `06_update_pbir_darkmode.py`)**: Builds the 3-table Power BI model (`Fact_Applications`, `Dim_Month`, `Variant_Benchmark`), registers `DarkRiskTheme.json`, and compiles 17 visuals on `ReportSectionMain` with reconciled DAX measures (`dax_validation.json`).
+4. **Semantic Model & PBIP Dashboard (`power_query_m_scripts.m`, `dax_measures.dax`)**: Defines the 3-table Power BI model (`Fact_Applications`, `Dim_Month`, `Variant_Benchmark`), applies `DarkRiskTheme.json`, and renders 17 visuals on `ReportSectionMain` with reconciled DAX measures (`dax_validation.json`).
 
 ## Dashboard
 
